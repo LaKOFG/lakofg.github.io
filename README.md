@@ -48,8 +48,8 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  33b9b11bee976e109a0fc404d5baf1f72a03a871944e9e5129c8a0b7e4072084
-Linux    1b8660aaf0eb0562dec8879cef0e68b114db8522333588f0c9fa1088f9cd151b
+Windows  4a891951617c674c5e7b3c6c83f2c928407217b6816e13e1eb4ab2d2048c569a
+Linux    863e13dadef13745ccf4e58d7caa4ef0729467d3be43ff7a47703bc26484e293
 ```
 </details>
 
