@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LaKOFG — La KOF Global</title>
+<meta name="description" content="LaKOFG: a competitive KOF 2002 made by fans. Free, non-profit, with online play, ranked, 60 fps and much more.">
+<link rel="alternate" hreflang="es" href="https://lakofg.github.io/">
+<link rel="alternate" hreflang="en" href="https://lakofg.github.io/en/">
+<link rel="alternate" hreflang="pt" href="https://lakofg.github.io/pt/">
+<link rel="alternate" hreflang="fr" href="https://lakofg.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://lakofg.github.io/it/">
+<link rel="alternate" hreflang="de" href="https://lakofg.github.io/de/">
+<link rel="alternate" hreflang="ja" href="https://lakofg.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://lakofg.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://lakofg.github.io/en/">
+<style>
+  :root{
+    --bg:#0b0b0f; --bg2:#121219; --panel:rgba(255,255,255,.04); --line:rgba(255,255,255,.09);
+    --txt:#ececf1; --mut:#9a9aa8; --red:#e0262f; --red2:#ff4a4f; --gold:#f2c14e; --gold2:#ffe39a;
+    --r:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--txt);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:hidden}
+  a{color:var(--gold);text-decoration:none}
+  a:hover{color:var(--gold2)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:Impact,"Arial Black","Segoe UI Black",sans-serif;font-weight:900;letter-spacing:.04em;line-height:1.1;text-transform:uppercase}
+  h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+  h2 .acc{color:var(--red)}
+  h3{font-size:19px;letter-spacing:.05em;margin-bottom:6px}
+  .kicker{color:var(--gold);font-size:13px;letter-spacing:.25em;text-transform:uppercase;font-weight:700;margin-bottom:8px}
+  .lead{color:var(--mut);font-size:18px;max-width:760px}
+  section{padding:90px 0;border-top:1px solid var(--line)}
+
+  /* NAV */
+  nav{position:sticky;top:0;z-index:20;background:rgba(11,11,15,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .logo{font-family:Impact,"Arial Black",sans-serif;font-size:24px;letter-spacing:.06em;color:#fff}
+  .logo b{color:var(--red)}
+  nav ul{display:flex;gap:22px;list-style:none}
+  nav ul a{color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+  nav ul a:hover{color:#fff}
+  @media(max-width:860px){nav ul{display:none}}
+
+  /* HERO */
+  .hero{position:relative;padding:110px 0 100px;overflow:hidden;border-top:0}
+  .hero::before{content:"";position:absolute;inset:-20%;background:
+     radial-gradient(600px 380px at 75% 30%,rgba(224,38,47,.28),transparent 70%),
+     radial-gradient(500px 340px at 15% 80%,rgba(242,193,78,.12),transparent 70%);z-index:-1}
+  .hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.18;
+     background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px)}
+  .hero h1{font-size:clamp(54px,10vw,120px);line-height:.92}
+  .hero h1 .g{display:block;font-size:.34em;letter-spacing:.32em;color:var(--gold);margin-top:14px}
+  .hero h1 .r{color:var(--red);text-shadow:0 0 40px rgba(224,38,47,.55)}
+  .hero p{font-size:20px;color:#cfcfd8;max-width:640px;margin:26px 0 34px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px}
+  .tag{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:5px 14px;font-size:13px;color:#d6d6de;font-weight:600}
+  .tag.free{border-color:rgba(242,193,78,.5);color:var(--gold2)}
+
+  /* BOTONES DE CRISTAL (como el menú del juego) */
+  .btns{display:flex;flex-wrap:wrap;gap:14px}
+  .glass{position:relative;display:inline-flex;align-items:center;gap:12px;padding:15px 26px;border-radius:10px;
+     font-family:Impact,"Arial Black",sans-serif;letter-spacing:.08em;font-size:18px;color:#fff;text-transform:uppercase;
+     background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.03) 48%,rgba(0,0,0,.25) 52%,rgba(255,255,255,.04)),
+                linear-gradient(135deg,#3a3a44,#1c1c22);
+     border:1px solid rgba(242,193,78,.55);box-shadow:0 0 0 1px rgba(0,0,0,.6) inset,0 8px 30px rgba(0,0,0,.45);transition:.2s}
+  .glass.red{background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,.04) 48%,rgba(0,0,0,.22) 52%,rgba(255,255,255,.05)),
+                linear-gradient(135deg,#d3242c,#7a1015)}
+  .glass:hover{color:#fff;transform:translateY(-2px);border-color:var(--gold2);box-shadow:0 0 22px rgba(242,193,78,.35),0 10px 34px rgba(0,0,0,.5)}
+  .glass small{font-family:"Segoe UI",system-ui,sans-serif;font-size:12px;letter-spacing:.02em;opacity:.8;text-transform:none;font-weight:600}
+  .glass .ico{font-size:22px}
+
+  /* NÚMEROS */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+  .stat b{display:block;font-family:Impact,"Arial Black",sans-serif;font-size:40px;color:#fff;line-height:1}
+  .stat span{color:var(--mut);font-size:14px}
+  @media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* TARJETAS */
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:600px){.grid,.grid.two{grid-template-columns:1fr}}
+  .card{background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:.2s}
+  .card:hover{border-color:rgba(224,38,47,.45);transform:translateY(-2px)}
+  .card .em{font-size:28px;margin-bottom:10px;display:block}
+  .card p,.card li{color:#c4c4cf;font-size:15px}
+  .card ul{padding-left:18px;margin-top:6px}
+  .card li{margin:3px 0}
+
+  /* RANGOS */
+  .ranks{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .rank{flex:1 1 120px;text-align:center;padding:18px 10px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
+  .badge{width:58px;height:66px;margin:0 auto 10px;clip-path:polygon(50% 0,100% 22%,100% 70%,50% 100%,0 70%,0 22%);
+     display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:22px;color:rgba(0,0,0,.55);
+     box-shadow:inset 0 0 0 3px rgba(255,255,255,.3)}
+  .rank b{display:block;font-size:14px;letter-spacing:.08em}
+  .rank span{color:var(--mut);font-size:12px}
+  .b-madera{background:linear-gradient(160deg,#b07a4a,#5e3a1e)}
+  .b-plata{background:linear-gradient(160deg,#f1f1f4,#8b8f99)}
+  .b-oro{background:linear-gradient(160deg,#ffe28a,#b6831c)}
+  .b-platino{background:linear-gradient(160deg,#c9fbff,#3e9fb0)}
+  .b-esmeralda{background:linear-gradient(160deg,#8ff7b5,#138a4a)}
+  .b-diamante{background:linear-gradient(160deg,#b9d4ff,#3e5fd8)}
+  .b-retador{background:linear-gradient(160deg,#ff9a9e,#a3121c)}
+  .b-leyenda{background:linear-gradient(160deg,#e3b8ff,#6a1fb0)}
+  .b-top{background:conic-gradient(from 0deg,#ff5f6d,#ffc371,#7cffcb,#5ab8ff,#c56bff,#ff5f6d);animation:spin 6s linear infinite}
+  @keyframes spin{to{filter:hue-rotate(360deg)}}
+
+  /* TIENDA */
+  .coin{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+     background:radial-gradient(circle at 35% 30%,#fff3c4,#f2c14e 45%,#a87412);color:#5a3a00;font-weight:900;font-size:12px;vertical-align:-5px;margin-right:4px;box-shadow:0 0 10px rgba(242,193,78,.5)}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+  th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+  th{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+  td{color:#d2d2dc}
+  td.n{text-align:right;white-space:nowrap;font-weight:700;color:#fff}
+  .note{margin-top:22px;padding:16px 18px;border-left:3px solid var(--gold);background:rgba(242,193,78,.06);border-radius:0 10px 10px 0;color:#e6dcc0;font-size:15px}
+
+  /* LÍNEA DE TIEMPO */
+  .tl{position:relative;margin-top:44px;padding-left:30px}
+  .tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--red),var(--gold))}
+  .ev{position:relative;margin-bottom:28px}
+  .ev::before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--red)}
+  .ev .d{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+  .ev h3{margin:2px 0 4px}
+  .ev p{color:#c4c4cf;font-size:15px;max-width:820px}
+  .ver{display:inline-block;background:var(--red);color:#fff;font-weight:800;font-size:12px;border-radius:5px;padding:1px 7px;margin-left:6px;letter-spacing:.05em;vertical-align:2px}
+
+  /* PASOS */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .step::before{content:counter(s);display:flex;width:38px;height:38px;border-radius:50%;align-items:center;justify-content:center;
+     background:var(--red);font-family:Impact,sans-serif;font-size:20px;margin-bottom:12px}
+  .step p{color:#c4c4cf;font-size:15px}
+
+  /* FUTURO */
+  .road{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  @media(max-width:900px){.road{grid-template-columns:1fr}}
+  .col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+  .col h3{font-size:16px}
+  .col h3 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:1px}
+  .col ul{list-style:none;margin-top:10px}
+  .col li{padding:9px 0;border-bottom:1px dashed var(--line);color:#c9c9d3;font-size:15px}
+  .col li:last-child{border:0}
+
+
+  /* CAPTURAS */
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  @media(max-width:900px){.shots{grid-template-columns:1fr 1fr}}
+  .shots figure{background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;transition:.2s}
+  .shots figure:hover{border-color:rgba(242,193,78,.5);transform:translateY(-2px)}
+  .shots img{display:block;width:100%;aspect-ratio:320/224;image-rendering:pixelated}
+  .shots figcaption{padding:8px 12px;font-size:13px;color:var(--mut)}
+
+  /* LEGAL */
+  .legal{background:var(--bg2)}
+  .legal p{color:#b9b9c4;font-size:15px;margin-bottom:12px;max-width:880px}
+  footer{padding:36px 0;border-top:1px solid var(--line);color:var(--mut);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+<style>
+  .idioma{display:flex;align-items:center;gap:6px}
+  .idioma select{background:#1a1a22;color:#fff;border:1px solid rgba(242,193,78,.45);border-radius:8px;padding:6px 8px;font:600 13px "Segoe UI",system-ui,sans-serif;cursor:pointer}
+  .idioma select:hover{border-color:var(--gold2)}
+  nav .der{display:flex;align-items:center;gap:22px}
+  html:lang(ja) body,html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{font-family:"Yu Gothic UI","Yu Gothic",Meiryo,"Hiragino Sans","Noto Sans JP",sans-serif}
+  html:lang(ko) body,html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
+  html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h2,html:lang(ko) h3{font-weight:800;letter-spacing:.02em}
+</style>
+<script>
+(function(){
+  var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko"], actual="en", raiz="../";
+  window.irIdioma=function(l,guardar){ if(guardar){try{localStorage.setItem("lakofg_idioma",l)}catch(e){}}
+    location.href=raiz+(l==="es"?"":l+"/")+(location.protocol==="file:"?"index.html":"")+location.hash; };
+  var g=null; try{g=localStorage.getItem("lakofg_idioma")}catch(e){}
+  var q=(location.search.match(/[?&]lang=([a-z]{2})/)||[])[1];
+  if(q&&L.indexOf(q)>=0){ if(q!==actual){irIdioma(q,true);} return; }
+  if(g){ if(g!==actual&&L.indexOf(g)>=0){irIdioma(g,false);} return; }
+  var nav=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||"es"]);
+  for(var i=0;i<nav.length;i++){ var c=String(nav[i]).slice(0,2).toLowerCase();
+    if(L.indexOf(c)>=0){ if(c!==actual){irIdioma(c,false);} return; } }
+  if(actual!=="en"&&!/^es/i.test(nav[0])){ irIdioma("en",false); }
+})();
+</script>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#">La<b>KOF</b>G</a>
+  <div class="der">
+  <ul>
+    <li><a href="#que-es">About</a></li>
+    <li><a href="#juego">The game</a></li>
+    <li><a href="#online">Online</a></li>
+    <li><a href="#emulador">Emulator</a></li>
+    <li><a href="#tienda">Shop</a></li>
+    <li><a href="#historia">Story</a></li>
+    <li><a href="#futuro">Roadmap</a></li>
+    <li><a href="#donar">Donate</a></li>
+    <li><a href="#comunidad">Contact</a></li>
+    <li><a href="#descargar">Download</a></li>
+  </ul>
+  <label class="idioma" title="Language">🌐 <select onchange="irIdioma(this.value,true)" aria-label="Language"><option value="es">Español</option><option value="en" selected>English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it">Italiano</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option></select></label>
+  </div>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero"><div class="wrap">
+  <div class="kicker">Fan project · Version 0.06B</div>
+  <h1>La<span class="r">KOF</span>G<span class="g">La KOF Global</span></h1>
+  <p>A competitive, polished, online <b>The King of Fighters 2002</b>. It runs at true 60 fps and adds new menus, ranked, friends, a shop and a serious training mode. It's <b>free</b>, and we made it out of love for the game.</p>
+  <div class="tags">
+    <span class="tag free">100% free</span>
+    <span class="tag free">Non-profit</span>
+    <span class="tag">Windows and Linux</span>
+    <span class="tag">Rollback netcode</span>
+    <span class="tag">6 languages</span>
+  </div>
+  <div class="btns">
+    <a class="glass red" href="#que-es"><span class="ico">▼</span><span>Discover the project</span></a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b>40</b><span>characters with smooth 60 fps animation</span></div>
+    <div class="stat"><b>18</b><span>stages from other KOFs ('95 to 2003)</span></div>
+    <div class="stat"><b>~200</b><span>changes logged in the dev diary</span></div>
+    <div class="stat"><b>17</b><span>straight days of work, many nights included</span></div>
+  </div>
+</div></header>
+
+<!-- QUÉ ES -->
+<section id="que-es"><div class="wrap">
+  <div class="kicker">The project</div>
+  <h2>What is <span class="acc">LaKOFG</span>?</h2>
+  <p class="lead">LaKOFG is a hack of the original Neo Geo KOF 2002, modified from the inside: the game code, graphics, sound and menus. It isn't a different game or a remake. It's the 2002 you know, with everything the competitive community always wanted it to have.</p>
+  <div class="grid">
+    <div class="card"><span class="em">🎯</span><h3>Competitive</h3><p>Tournament-minded balance, +50% health for longer and more interesting fights, an 80-second timer and a training mode with everything you need to practice.</p></div>
+    <div class="card"><span class="em">🌎</span><h3>Global</h3><p>Play online against anyone with rollback, ranked, ranks, a world TOP 50 and friends. The server finds opponents in your country, your continent or worldwide.</p></div>
+    <div class="card"><span class="em">💛</span><h3>Free, forever</h3><p>Nothing is sold, and there are no ads or in-game payments. Shop coins can only be earned by playing. It's a project by fans, for fans.</p></div>
+  </div>
+</div></section>
+
+<!-- EL JUEGO -->
+<section id="juego"><div class="wrap">
+  <div class="kicker">Everything that changed</div>
+  <h2>The <span class="acc">game</span></h2>
+  <p class="lead">This is what LaKOFG adds on top of the original KOF 2002. Every change was tested in-game, frame by frame, with an automated test bench.</p>
+  <div class="card" style="margin-top:40px;border-color:rgba(224,38,47,.5);background:linear-gradient(135deg,rgba(224,38,47,.14),rgba(255,255,255,.02))">
+    <span class="em">⚖️</span><h3>Balance: Angel's infinite is gone</h3>
+    <p>In the original KOF 2002, Angel could chain her rush finisher (R + A) over and over for an infinite combo made only of finishers. In LaKOFG that finisher <b>can only be used once per combo</b>. Angel still has her long, flashy combos, but she can no longer kill someone without letting them respond.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><span class="em">🎞️</span><h3>Smooth 60 fps</h3><p>All 40 characters have new in-between frames so movement looks smooth without distorting them. Stages too: flags, windmills, background crowds and lamps now move at 60 frames per second.</p></div>
+    <div class="card"><span class="em">🧭</span><h3>New menus</h3><p>A main menu with animated glass buttons, real stage backgrounds that pan, and random victory portraits. In Story Mode, Rugal appears with a fiery aura.</p></div>
+    <div class="card"><span class="em">👥</span><h3>Redesigned select screen</h3><p>43 selectable fighters (including Kusanagi and the Orochi trio) plus a random slot. Characters appear full-body and animated. You can pick a skin, and it's never the same as your opponent's. Both players' rank cards are shown at the top.</p></div>
+    <div class="card"><span class="em">🥋</span><h3>Serious training</h3><p>From the COIN 2 menu you control what the dummy does (stand, crouch, jump, walk, run…), counter, guard, power, health, roll, escape and speed at 100, 75 or 50%. You can also show hitboxes, input history, frame advantage and damage, and record the dummy to replay what you did.</p></div>
+    <div class="card"><span class="em">❤️</span><h3>Revamped HUD</h3><p>Thin bars, small portraits and a health bar that shifts from green to red, with a golden heartbeat in the danger zone. The HIT counter has 5 styles (ORIGINAL, NEON, NIGHT, WARM, GLITCH) and MAX mode no longer flickers.</p></div>
+    <div class="card"><span class="em">🏟️</span><h3>Extra stages</h3><p>18 stages from KOF '95 to 2003 for Training and VS, plus a grid LABORATORY. They aren't in the download: the installer extracts them from your own ROMs.</p></div>
+    <div class="card"><span class="em">🎵</span><h3>Your music</h3><p>The game ships with the original 2002 soundtrack, and you can also drop your own songs into a folder and pick them in a match. There's a <b>STREAM MODE</b> for broadcasting on YouTube or Twitch without copyright issues.</p></div>
+    <div class="card"><span class="em">⚙️</span><h3>Settings that stick</h3><p>Timer at 60, 80, 99 or infinite, separate volume for music, hits and voices, and FLASH effect on or off. Your choices are saved when you turn the game off.</p></div>
+    <div class="card"><span class="em">🗣️</span><h3>6 languages</h3><p>Spanish, English, Portuguese, French, Italian and German. Texts have the same length in every language, so two players using different languages can play online without desyncing.</p></div>
+  </div>
+
+  <div class="shots">
+    <figure><img src="../img/menu.png" alt="New main menu" loading="lazy"><figcaption>New main menu</figcaption></figure>
+    <figure><img src="../img/pelea.png" alt="Compact in-fight HUD" loading="lazy"><figcaption>Compact in-fight HUD</figcaption></figure>
+    <figure><img src="../img/entrenamiento.png" alt="COIN 2 training menu" loading="lazy"><figcaption>COIN 2 training menu</figcaption></figure>
+    <figure><img src="../img/personalizacion.png" alt="HIT and MAX customization" loading="lazy"><figcaption>HIT and MAX customization</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- EN LÍNEA -->
+<section id="online"><div class="wrap">
+  <div class="kicker">Multiplayer</div>
+  <h2>Play <span class="acc">online</span></h2>
+  <p class="lead">The MULTIPLAYER menu is inspired by modern shooters: a spinning planet, your player card, friends online and recent matches, all drawn inside the game.</p>
+  <div class="grid">
+    <div class="card"><span class="em">⚡</span><h3>Quick match</h3><p>Casual matches from FT1 to FT5. You're only paired with someone who chose the same format, and you can ask for a rematch at the end.</p></div>
+    <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>First to 5. You win about +25 points and lose about −20, adjusted by your opponent's rank, with +5 for a 3-0 win. Quitting midway counts as a loss, and after ranking up you get a few protected matches before you can drop.</p></div>
+    <div class="card"><span class="em">🔐</span><h3>Gmail account</h3><p>Scan a QR code with your phone and you're done, no passwords to type. The server keeps your points, so nobody can inflate them from their PC.</p></div>
+    <div class="card"><span class="em">🤝</span><h3>Friends</h3><p>Every player has a 6-letter friend code. From the panel you can view profiles, add or block players, and choose who can send you requests: opponents, everyone or nobody.</p></div>
+    <div class="card"><span class="em">🎬</span><h3>Theater Mode</h3><p>Replay your last 5 matches and save 5 to your profile for others to watch.</p></div>
+    <div class="card"><span class="em">📍</span><h3>Search filter</h3><p>With the D button you choose to look for opponents worldwide, on your continent or in your country, for a better ping.</p></div>
+  </div>
+
+  <h3 style="margin-top:60px;font-size:24px">Ranks</h3>
+  <p class="lead" style="font-size:16px">Your first 5 RANKED matches are placement matches. Each rank has 5 divisions (from 5 to 1) of 100 points each. Past 3500 points you reach LEGEND, and the world's 50 best players hold the TOP 50 title. Number 1 has a badge of their own.</p>
+  <div class="ranks">
+    <div class="rank"><div class="badge b-madera">W</div><b>WOOD</b><span>0 – 500</span></div>
+    <div class="rank"><div class="badge b-plata">S</div><b>SILVER</b><span>501 – 1000</span></div>
+    <div class="rank"><div class="badge b-oro">G</div><b>GOLD</b><span>1001 – 1500</span></div>
+    <div class="rank"><div class="badge b-platino">PT</div><b>PLATINUM</b><span>1501 – 2000</span></div>
+    <div class="rank"><div class="badge b-esmeralda">E</div><b>EMERALD</b><span>2001 – 2500</span></div>
+    <div class="rank"><div class="badge b-diamante">◆</div><b>DIAMOND</b><span>2501 – 3000</span></div>
+    <div class="rank"><div class="badge b-retador">⚔</div><b>CHALLENGER</b><span>3001 – 3500</span></div>
+    <div class="rank"><div class="badge b-leyenda">★</div><b>LEGEND</b><span>+3500</span></div>
+    <div class="rank"><div class="badge b-top">50</div><b>TOP 50</b><span>the best in the world</span></div>
+  </div>
+</div></section>
+
+<!-- EMULADOR -->
+<section id="emulador"><div class="wrap">
+  <div class="kicker">Under the hood</div>
+  <h2>Our <span class="acc">emulator</span></h2>
+  <p class="lead">LaKOFG doesn't run on just any MAME. We started from GroovyMAME, the MAME version built for the lowest possible latency, and modified it from the inside: we added online play, tuned it so the controls feel better and fixed bugs. We built it with only what Neo Geo needs, so it's lighter.</p>
+  <div class="grid">
+    <div class="card"><span class="em">⏪</span><h3>Home-made rollback</h3><p>MAME has no rollback netplay. We added it ourselves: the emulator saves the game state every frame in half a millisecond, and if your opponent's input arrives late it rewinds a few frames and recalculates them without you noticing. Tested at 50, 100 and 150 ms ping, with packet loss and spikes: matches never desynced. Sound doesn't repeat while it recalculates.</p></div>
+    <div class="card"><span class="em">⏱️</span><h3>Exactly 60 frames</h3><p>The original Neo Geo runs at 59.18 frames per second, which doesn't match today's monitors and causes small stutters. Our emulator runs the game at exactly 60.0000, so every frame lands right on your 60 or 120 Hz screen.</p></div>
+    <div class="card"><span class="em">🎮</span><h3>Faster controls</h3><p>From the moment you press a button until the frame is ready for the screen takes 1.9 ms, versus 16.6 ms with the default settings. We measured it: the emulator no longer lets the processor sleep between frames.</p></div>
+    <div class="card"><span class="em">🚀</span><h3>No slowdown</h3><p>The Neo Geo's processor is emulated 1.5 times faster. The game doesn't run faster, but it has plenty of time for every frame: in the heaviest scenes, dropped frames went from 5.8% to 0.5%.</p></div>
+    <div class="card"><span class="em">🛡️</span><h3>Fair play online</h3><p>In an online match the emulator blocks resetting, saving and loading states, pausing, changing speed, cheats and the Unibios secret menu. Every few frames both games compare a memory fingerprint to confirm they're in sync.</p></div>
+    <div class="card"><span class="em">🔧</span><h3>Bugs fixed</h3><p>Going through the emulator code, we found and fixed 3 real bugs: an out-of-bounds read in the cartridge slots, an uninitialized cartridge type that sometimes broke startup, and a texture memory leak that could freeze the game.</p></div>
+  </div>
+  <div class="card" style="margin-top:22px">
+    <h3>Regular MAME vs. LaKOFG's</h3>
+    <table>
+      <tr><th></th><th>Regular MAME</th><th style="color:var(--red2)">LaKOFG</th></tr>
+      <tr><td>Rollback online play</td><td>✗</td><td class="n" style="text-align:left">✓</td></tr>
+      <tr><td>Frames per second</td><td>59.18</td><td class="n" style="text-align:left">60.0000</td></tr>
+      <tr><td>Input-to-screen latency (measured)</td><td>16.6 ms</td><td class="n" style="text-align:left">1.9 ms</td></tr>
+      <tr><td>Dropped frames in heavy scenes</td><td>5.8%</td><td class="n" style="text-align:left">0.5%</td></tr>
+      <tr><td>Cheats and save states in online matches</td><td>Allowed</td><td class="n" style="text-align:left">Blocked</td></tr>
+      <tr><td>Emulator bugs fixed</td><td>—</td><td class="n" style="text-align:left">3</td></tr>
+    </table>
+    <p style="color:var(--mut);font-size:13px;margin-top:12px">Measurements taken by us with LaKOFG on the same PC. Latency was measured on Linux in windowed mode.</p>
+  </div>
+</div></section>
+
+<!-- TIENDA --><section id="tienda"><div class="wrap">
+  <div class="kicker">Coins and rewards</div>
+  <h2>The <span class="acc">shop</span></h2>
+  <p class="lead">The shop has items to customize your game. <b>Everything is earned by playing</b>: nothing can be bought with real money, and it never will be.</p>
+
+  <div class="grid two">
+    <div class="card">
+      <h3>How to earn coins</h3>
+      <table>
+        <tr><th>Action</th><th style="text-align:right">Coins</th></tr>
+        <tr><td>Play a quick match</td><td class="n"><span class="coin">¢</span>1</td></tr>
+        <tr><td>Play a RANKED match</td><td class="n"><span class="coin">¢</span>1</td></tr>
+        <tr><td>Reward for logging in 5 days</td><td class="n"><span class="coin">¢</span>10</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Available today</h3>
+      <table>
+        <tr><th>Item</th><th style="text-align:right">Price</th></tr>
+        <tr><td>ORIGINAL HIT / MAX style</td><td class="n">Free</td></tr>
+        <tr><td>New HIT and MAX styles</td><td class="n"><span class="coin">¢</span>10 · 25 · 40</td></tr>
+        <tr><td><b>ANGEL GLITCH</b> skin (neon, 60 fps)</td><td class="n"><span class="coin">¢</span>1000</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="note">Online, each player sees their own hit and MAX style: what you unlock is yours to show off. The server decides everything (coins, purchases and saved replays), so nobody can cheat from their PC.</div>
+
+  <h3 style="margin-top:50px;font-size:22px">Coming to the shop</h3>
+  <div class="grid">
+    <div class="card"><span class="em">🖼️</span><h3>Frames and emblems</h3><p>New frames for your player card, with images, and emblems for your rank medallion.</p></div>
+    <div class="card"><span class="em">🎨</span><h3>More skins</h3><p>New hand-made pixel art character skins in the style of ANGEL GLITCH.</p></div>
+    <div class="card"><span class="em">🏅</span><h3>Season rewards</h3><p>At the end of each ranked season (every 2 or 3 months) there will be exclusive rewards based on the rank you reached.</p></div>
+  </div>
+</div></section>
+
+<!-- HISTORIA -->
+<section id="historia"><div class="wrap">
+  <div class="kicker">How it was made</div>
+  <h2>The <span class="acc">story</span> of the project</h2>
+  <p class="lead">It all started with a ROM from 2002 and the idea that it could be better. We worked many hours in a row, nights included: we took the game apart byte by byte, figured out how it draws, sounds and thinks, and put it back together. Every improvement was tested in-game, recorded and reviewed frame by frame until it was right.</p>
+
+  <div class="tl">
+    <div class="ev"><div class="d">November 25</div><h3>Opening the game</h3><p>The ROM was decrypted and checked byte by byte against the emulator. The technical map began: where the game stores health, hits, buttons and sprites. That same day an AI bot that plays Angel was born, to test the game nonstop.</p></div>
+    <div class="ev"><div class="d">November 30</div><h3>First versions <span class="ver">0.00A</span><span class="ver">0.01A</span><span class="ver">0.02A</span></h3><p>Our own cartridge was built with balance changes, +50% health, Spanish menus, settings, the redesigned select screen, the new HUD, music, stages from other KOFs, skins and 60 fps smoothness. Also an automated test bench and training with dummy record and playback.</p></div>
+    <div class="ev"><div class="d">December 1</div><h3>Complete training <span class="ver">0.03A</span></h3><p>The COIN 2 menu with everything (roll, escape, speed), unique skins, the MAX heartbeat and the CUSTOMIZATION menu.</p></div>
+    <div class="ev"><div class="d">December 2 to 6</div><h3>Glass and living stages <span class="ver">0.04A</span></h3><p>Glass buttons arrived, along with Rugal's aura and the new select background. Stage by stage (Italy, Mexico, Japan, Port, China, Holland, Ruins, Base) the background animations were redone at 60 fps without slowdown. In Holland the real rotation of the windmill blades was calculated so they spin evenly.</p></div>
+    <div class="ev"><div class="d">December 8</div><h3>Intro and music</h3><p>A new video intro was added inside the game, plus 7 new songs to choose from.</p></div>
+    <div class="ev"><div class="d">December 9</div><h3>Going online</h3><p>We rented our own server in Boston and built the networked game for Windows and Linux, with rollback. The game finds opponents on its own.</p></div>
+    <div class="ev"><div class="d">December 10</div><h3>Full MULTIPLAYER <span class="ver">0.05A</span></h3><p>That day brought the planet, quick match, RANKED with ranks, TOP 50, Gmail accounts via QR, anti-cheat protection, the coin shop, Theater Mode and version checking.</p></div>
+    <div class="ev"><div class="d">December 11</div><h3>LaKOFG is born <span class="ver">0.06B</span></h3><p>The project gets its name. That day brought the 6 languages, player music, STREAM MODE, rank cards on the select screen, friends, the rank table, the country filter and the installer for Windows and Linux.</p></div>
+  </div>
+
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Custom tools</h3><p>To make it, we built our own tools: a recorder that saves video and per-frame data, a test bench that plays by itself and compares screenshots, an AI bot and sprite simulators.</p></div>
+    <div class="card"><h3>Made with AI</h3><p>The project was developed together with <b>Claude</b>, Anthropic's AI. The creator decided what was shown and how, and the AI helped with the game code.</p></div>
+    <div class="card"><h3>Attention to detail</h3><p>Whenever something looked wrong, even a single frame or a 16×16 pixel tile, it was recorded, the cause was found and it was fixed at the root.</p></div>
+  </div>
+</div></section>
+
+<!-- FUTURO -->
+<section id="futuro"><div class="wrap">
+  <div class="kicker">Roadmap</div>
+  <h2>What's <span class="acc">next</span></h2>
+  <div class="road">
+    <div class="col"><h3><span class="dot" style="background:var(--red)"></span>Now</h3><ul>
+      <li>Open beta of online play</li><li>Testing on many Windows PCs</li><li>Automatic updates from the server</li><li>Rank cards in Theater Mode too</li>
+    </ul></div>
+    <div class="col"><h3><span class="dot" style="background:var(--gold)"></span>Soon</h3><ul>
+      <li>Ranked seasons with rewards</li><li>New frames, emblems and skins in the shop</li><li>Private matches with friends</li><li>More stages animated at 60 fps</li><li>Unique stages made for LaKOFG</li>
+    </ul></div>
+    <div class="col"><h3><span class="dot" style="background:#7c8cff"></span>Later on</h3><ul>
+      <li>In-game leagues and tournaments</li><li>Tops by country and by character</li><li>Game in Japanese</li><li>New characters, done right</li><li>Whatever the community asks for</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<!-- DONACIONES -->
+<section id="donar"><div class="wrap">
+  <div class="kicker">Support the project</div>
+  <h2>Voluntary <span class="acc">donations</span></h2>
+  <p class="lead">LaKOFG is free and always will be. If you like it and want to help it keep growing, you can donate. Every contribution goes to this:</p>
+  <div class="grid two">
+    <div class="card"><span class="em">🖥️</span><h3>Server and domain</h3><p>The Boston server that runs online play is paid every month. With our own domain, the page will have an easy-to-remember name instead of numbers.</p></div>
+    <div class="card"><span class="em">🛠️</span><h3>Keep moving forward</h3><p>More hours of work to polish the game, fix bugs and release new versions more often.</p></div>
+    <div class="card"><span class="em">🎨</span><h3>Pixel art artists</h3><p>Hiring talented pixel artists to make the <b>unique skin for every player</b> a reality: change shoes, pants, shirt, jacket and more, so your fighter looks like nobody else's. Plus unique and special skins.</p></div>
+    <div class="card"><span class="em">🏟️</span><h3>Stages and characters</h3><p>Unique stages made just for LaKOFG. And in the distant future, new characters, but only if they can be done right, at the level of the originals.</p></div>
+  </div>
+
+  <div class="grid two" style="margin-top:22px">
+    <div class="card" id="marcador" data-sin="No donations yet. You could be the first!" data-meta="Goal: {meta} · {para}" data-fecha="Updated: {fecha}">
+      <h3>Donation tracker</h3>
+      <div style="display:flex;align-items:baseline;gap:10px;margin:14px 0 6px">
+        <span class="coin" style="width:30px;height:30px;font-size:15px">$</span>
+        <b id="dn-total" style="font:900 44px/1 Impact,'Arial Black',sans-serif;color:#fff">—</b>
+        <span id="dn-moneda" style="color:var(--mut);font-weight:700"></span>
+      </div>
+      <div id="dn-barra-caja" style="display:none;height:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:10px 0 6px">
+        <div id="dn-barra" style="height:100%;width:0;background:linear-gradient(90deg,var(--red),var(--gold));border-radius:99px;transition:width 1s"></div>
+      </div>
+      <p id="dn-meta-txt" style="color:var(--mut);font-size:14px"></p>
+      <p id="dn-fecha" style="color:var(--mut);font-size:12px;margin-top:8px"></p>
+    </div>
+    <div class="card">
+      <h3>Donors</h3>
+      <ul id="dn-lista" style="list-style:none;margin-top:10px;max-height:260px;overflow:auto"></ul>
+      <p style="color:var(--mut);font-size:13px;margin-top:12px">🎮 In the future, the donor list will also appear inside the game, as a thank-you.</p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:22px">
+    <h3>How to donate</h3>
+    <p>For now, donations are arranged by email. Write to <b>lakofgonline@gmail.com</b> with the subject [DONATION] and we'll reply with how to send it. Also tell us whether you want to appear on the donor list and under what name, or prefer to stay anonymous.</p>
+    <div class="btns" style="margin-top:18px">
+      <a class="glass red" href="mailto:lakofgonline@gmail.com?subject=[DONATION]%20"><span class="ico">💛</span><span>I want to donate<br><small>lakofgonline@gmail.com</small></span></a>
+    </div>
+  </div>
+  <div class="note">Donations are voluntary and <b>give no advantages or items in the game</b>: everything in the shop is still earned only by playing. The tracker on this page shows what has been received.</div>
+</div></section>
+<script>
+(function(){
+  var m=document.getElementById("marcador"); if(!m) return;
+  fetch("https://179.197.92.187/donaciones.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+    var fmt=function(n){return Number(n||0).toLocaleString(document.documentElement.lang,{maximumFractionDigits:2})};
+    document.getElementById("dn-total").textContent=fmt(d.total);
+    document.getElementById("dn-moneda").textContent=d.moneda||"";
+    if(d.meta){ document.getElementById("dn-barra-caja").style.display="block";
+      document.getElementById("dn-barra").style.width=Math.min(100,100*(d.total||0)/d.meta)+"%";
+      document.getElementById("dn-meta-txt").textContent=m.dataset.meta.replace("{meta}",fmt(d.meta)+" "+(d.moneda||"")).replace("{para}",d.meta_para||""); }
+    if(d.actualizado){ document.getElementById("dn-fecha").textContent=m.dataset.fecha.replace("{fecha}",d.actualizado); }
+    var ul=document.getElementById("dn-lista"), l=d.donadores||[];
+    if(!l.length){ var li=document.createElement("li"); li.style.color="var(--mut)"; li.textContent=m.dataset.sin; ul.appendChild(li); return; }
+    l.forEach(function(x){ var li=document.createElement("li");
+      li.style.cssText="padding:8px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:10px";
+      var a=document.createElement("span"); a.textContent="💛 "+(x.nombre||"—");
+      var b=document.createElement("span"); b.style.color="var(--mut)"; b.style.fontSize="13px"; b.textContent=x.fecha||"";
+      li.appendChild(a); li.appendChild(b); ul.appendChild(li); });
+  }).catch(function(){ document.getElementById("dn-total").textContent="0"; });
+})();
+</script>
+
+<!-- COMUNIDAD --><section id="comunidad"><div class="wrap">
+  <div class="kicker">Community</div>
+  <h2>Send us <span class="acc">an email</span></h2>
+  <p class="lead">LaKOFG gets better thanks to the people who play it. If you found a bug, have an idea or want to help with the project, write to us at <a href="mailto:lakofgonline@gmail.com"><b>lakofgonline@gmail.com</b></a>. News is posted on this page.</p>
+  <div class="grid">
+    <div class="card"><span class="em">🐞</span><h3>Report bugs</h3><p>If something looks wrong or the game stutters, tell us which stage, which characters and what you were doing. A screenshot or video helps a lot.</p><p style="margin-top:10px"><a href="mailto:lakofgonline@gmail.com?subject=[BUG]%20">Subject: [BUG] →</a></p></div>
+    <div class="card"><span class="em">💡</span><h3>Ideas and suggestions</h3><p>A balance change, a skin, something for the shop or a new mode? Every idea gets read.</p><p style="margin-top:10px"><a href="mailto:lakofgonline@gmail.com?subject=[IDEA]%20">Subject: [IDEA] →</a></p></div>
+    <div class="card"><span class="em">🤝</span><h3>I want to contribute</h3><p>If you know pixel art, music, translation or programming, or just want to help test, there's a place for you.</p><p style="margin-top:10px"><a href="mailto:lakofgonline@gmail.com?subject=[CONTRIBUTE]%20">Subject: [CONTRIBUTE] →</a></p></div>
+  </div>
+  <div class="btns" style="margin-top:30px">
+    <a class="glass red" href="mailto:lakofgonline@gmail.com"><span class="ico">✉</span><span>lakofgonline@gmail.com<br><small>Bugs · ideas · contribute</small></span></a>
+  </div>
+</div></section>
+
+<!-- DESCARGAR -->
+<section id="descargar"><div class="wrap">
+  <div class="kicker">Installation</div>
+  <h2>How to <span class="acc">play</span></h2>
+  <p class="lead">The installer doesn't include the original game: it builds LaKOFG on top of <b>your own copy</b> of the ROMs.</p>
+  <div class="steps">
+    <div class="step"><h3>Download</h3><p>Get the installer for Windows or Linux and unzip it.</p></div>
+    <div class="step"><h3>Your ROMs</h3><p>Point it to your ROMs. KOF 2002 is required, and KOF '95 to 2003 add their stages.</p></div>
+    <div class="step"><h3>Choose</h3><p>Pick the language, the install folder and your music (optional). The installer creates the shortcuts.</p></div>
+    <div class="step"><h3>Fight!</h3><p>Scan the QR code with your phone to create your account and enter MULTIPLAYER.</p></div>
+  </div>
+  <div class="btns" style="margin-top:36px">
+    <a class="glass red" href="https://179.197.92.187/descargas/LaKOFG_Instalador_Windows.zip"><span class="ico">⬇</span><span>Windows<br><small>Installer · 375 MB</small></span></a>
+    <a class="glass" href="https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz"><span class="ico">⬇</span><span>Linux<br><small>Installer · 307 MB</small></span></a>
+  </div>
+  <div class="note" style="margin-top:26px">
+    <b>Does Windows say “Windows protected your PC”?</b><br>The page now uses <b>https</b> (the padlock) with a free Let's Encrypt certificate: your download is encrypted and arrives exactly as we uploaded it.<br><br>When you open the installer, Windows may show “Windows protected your PC”. That's because the program has no digital signature, which costs money every year, not because it has a virus. Click <b>More info → Run anyway</b>.<br><br>To check that your download is complete and unmodified, compare its SHA-256 fingerprint with these:
+    <div style="margin-top:10px;font:12px/1.6 Consolas,monospace;color:#bdb39a;word-break:break-all">SHA-256 Windows: 9a7fff61f0202f1e0fa576a3f516bcf74e2a6b8cd330468b8a24728fe0fe2908<br>SHA-256 Linux: fb46470af0d67affaaf8e27cfc0d3f777b41e2a62c889c11c30902b382d1628a</div>
+  </div>
+  <p style="color:var(--mut);font-size:13px;margin-top:14px">Version 0.06B · build 202612110709. If the server detects an old version, the game asks you to update. If you reinstall in the same folder, your profile is kept.</p></div></section>
+
+<!-- LEGAL -->
+<section class="legal"><div class="wrap">
+  <div class="kicker">Important</div>
+  <h2>Non-<span class="acc">profit</span></h2>
+  <p>LaKOFG is a free, non-profit fan project. Nothing is sold and there are no ads. Donations are voluntary, buy nothing in the game and are used only for the server, the domain and the project's development. Shop coins have no real value and cannot be bought.</p>
+  <p><b>No ROMs are distributed.</b> The installer only applies changes to ROMs the player already owns. You need your own legal copy of the games.</p>
+  <p><i>The King of Fighters</i>, its characters and its music are trademarks and works of SNK Corporation. This project is not affiliated with, endorsed or sponsored by SNK.</p>
+  <p style="color:var(--mut);font-size:13px">Third-party credits: emulation based on MAME / GroovyMAME. Country lookup with "IP Geolocation by <a href="https://db-ip.com">DB-IP</a>" (CC BY 4.0).</p>
+</div></section>
+
+<footer><div class="wrap">
+  <span>LaKOFG — La KOF Global · Made by fans, for fans.</span>
+  <span>2026</span>
+</div></footer>
+
+</body>
+</html>
