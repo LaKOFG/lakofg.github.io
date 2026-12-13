@@ -13,6 +13,7 @@
 <link rel="alternate" hreflang="de" href="https://lakofg.github.io/de/">
 <link rel="alternate" hreflang="ja" href="https://lakofg.github.io/ja/">
 <link rel="alternate" hreflang="ko" href="https://lakofg.github.io/ko/">
+<link rel="alternate" hreflang="zh" href="https://lakofg.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://lakofg.github.io/en/">
 <style>
   :root{
@@ -171,11 +172,12 @@
   nav .der{display:flex;align-items:center;gap:22px}
   html:lang(ja) body,html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{font-family:"Yu Gothic UI","Yu Gothic",Meiryo,"Hiragino Sans","Noto Sans JP",sans-serif}
   html:lang(ko) body,html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-  html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h2,html:lang(ko) h3{font-weight:800;letter-spacing:.02em}
+  html:lang(zh) body,html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+  html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h2,html:lang(ko) h3,html:lang(zh) h2,html:lang(zh) h3{font-weight:800;letter-spacing:.02em}
 </style>
 <script>
 (function(){
-  var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko"], actual="ja", raiz="../";
+  var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko", "zh"], actual="ja", raiz="../";
   window.irIdioma=function(l,guardar){ if(guardar){try{localStorage.setItem("lakofg_idioma",l)}catch(e){}}
     location.href=raiz+(l==="es"?"":l+"/")+(location.protocol==="file:"?"index.html":"")+location.hash; };
   var g=null; try{g=localStorage.getItem("lakofg_idioma")}catch(e){}
@@ -206,7 +208,7 @@
     <li><a href="#comunidad">お問い合わせ</a></li>
     <li><a href="#descargar">ダウンロード</a></li>
   </ul>
-  <label class="idioma" title="言語">🌐 <select onchange="irIdioma(this.value,true)" aria-label="言語"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it">Italiano</option><option value="de">Deutsch</option><option value="ja" selected>日本語</option><option value="ko">한국어</option></select></label>
+  <label class="idioma" title="言語">🌐 <select onchange="irIdioma(this.value,true)" aria-label="言語"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it">Italiano</option><option value="de">Deutsch</option><option value="ja" selected>日本語</option><option value="ko">한국어</option><option value="zh">简体中文</option></select></label>
   </div>
 </div></nav>
 
@@ -280,6 +282,11 @@
   <div class="kicker">Multiplayer</div>
   <h2><span class="acc">オンライン</span>対戦</h2>
   <p class="lead">MULTIPLAYERメニューは最近のシューティングゲームを参考にしています。回る惑星、プレイヤーカード、オンラインのフレンド、最近の試合。すべてゲームの中に描かれています。</p>
+  <div class="shots" style="margin-bottom:28px;grid-template-columns:repeat(3,1fr)">
+    <figure><img src="../img/multiplayer.png" alt="MULTIPLAYER パネル：プロフィールと対戦相手検索" loading="lazy"><figcaption>MULTIPLAYER パネル：プロフィールと対戦相手検索</figcaption></figure>
+    <figure><img src="../img/ranked.png" alt="RANKED サブメニュー" loading="lazy"><figcaption>RANKED サブメニュー</figcaption></figure>
+    <figure><img src="../img/partida_rapida.png" alt="クイックマッチ：FT1〜FT5 を選択" loading="lazy"><figcaption>クイックマッチ：FT1〜FT5 を選択</figcaption></figure>
+  </div>
   <div class="grid">
     <div class="card"><span class="em">⚡</span><h3>クイックマッチ</h3><p>FT1〜FT5のカジュアル対戦。同じ形式を選んだ人とだけマッチングし、終わったら再戦を申し込めます。</p></div>
     <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>5本先取。相手のランクに応じて勝てば約+25ポイント、負ければ約−20ポイント、3-0なら+5のボーナス。途中で抜けると負け扱いです。ランクが上がった直後は、数試合のあいだ降格しません。</p></div>
@@ -503,7 +510,7 @@
   </div>
   <div class="note" style="margin-top:26px">
     <b>「WindowsによってPCが保護されました」と表示される？</b><br>このページは無料のLet's Encrypt証明書による<b>https</b>（鍵マーク）に対応しました。ダウンロードは暗号化され、アップロードしたままの状態で届きます。<br><br>インストーラーを開くと「WindowsによってPCが保護されました」と出ることがあります。これはプログラムにデジタル署名（毎年費用がかかります）がないためで、ウイルスがあるからではありません。<b>詳細情報 → 実行</b>を押してください。<br><br>ダウンロードが完全で改変されていないか確かめたい場合は、SHA-256の値を以下と比べてください。
-    <div style="margin-top:10px;font:12px/1.6 Consolas,monospace;color:#bdb39a;word-break:break-all">SHA-256 Windows: bd2cf9bad23705bb9c7d6230bb05c8a7d93811c39886b55c19c05bbdb211a2e7<br>SHA-256 Linux: b92de56246f74d4bdedfcf49ad26d293d6d75879aef456bcb153cc323761aa0a</div>
+    <div style="margin-top:10px;font:12px/1.6 Consolas,monospace;color:#bdb39a;word-break:break-all">SHA-256 Windows: d43b1d3e385587abe9e8d6d4a7397a6223151562d6de4d9769ff26f5429c9908<br>SHA-256 Linux: cfba38a603d217b6460abff041086c2c613e809e74f7305223f587cd6130257b</div>
   </div>
   <p style="color:var(--mut);font-size:13px;margin-top:14px">バージョン 0.06B · ビルド 202612110709。サーバーが古いバージョンを検出すると、ゲームが更新を求めます。同じフォルダに再インストールすればプロフィールは残ります。</p></div></section>
 

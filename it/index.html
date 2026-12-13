@@ -13,6 +13,7 @@
 <link rel="alternate" hreflang="de" href="https://lakofg.github.io/de/">
 <link rel="alternate" hreflang="ja" href="https://lakofg.github.io/ja/">
 <link rel="alternate" hreflang="ko" href="https://lakofg.github.io/ko/">
+<link rel="alternate" hreflang="zh" href="https://lakofg.github.io/zh/">
 <link rel="alternate" hreflang="x-default" href="https://lakofg.github.io/en/">
 <style>
   :root{
@@ -171,11 +172,12 @@
   nav .der{display:flex;align-items:center;gap:22px}
   html:lang(ja) body,html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{font-family:"Yu Gothic UI","Yu Gothic",Meiryo,"Hiragino Sans","Noto Sans JP",sans-serif}
   html:lang(ko) body,html:lang(ko) h1,html:lang(ko) h2,html:lang(ko) h3{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}
-  html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h2,html:lang(ko) h3{font-weight:800;letter-spacing:.02em}
+  html:lang(zh) body,html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3{font-family:"Microsoft YaHei UI","Microsoft YaHei","PingFang SC","Noto Sans SC","Noto Sans CJK SC",sans-serif}
+  html:lang(ja) h2,html:lang(ja) h3,html:lang(ko) h2,html:lang(ko) h3,html:lang(zh) h2,html:lang(zh) h3{font-weight:800;letter-spacing:.02em}
 </style>
 <script>
 (function(){
-  var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko"], actual="it", raiz="../";
+  var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko", "zh"], actual="it", raiz="../";
   window.irIdioma=function(l,guardar){ if(guardar){try{localStorage.setItem("lakofg_idioma",l)}catch(e){}}
     location.href=raiz+(l==="es"?"":l+"/")+(location.protocol==="file:"?"index.html":"")+location.hash; };
   var g=null; try{g=localStorage.getItem("lakofg_idioma")}catch(e){}
@@ -206,7 +208,7 @@
     <li><a href="#comunidad">Contatti</a></li>
     <li><a href="#descargar">Scarica</a></li>
   </ul>
-  <label class="idioma" title="Lingua">🌐 <select onchange="irIdioma(this.value,true)" aria-label="Lingua"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it" selected>Italiano</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option></select></label>
+  <label class="idioma" title="Lingua">🌐 <select onchange="irIdioma(this.value,true)" aria-label="Lingua"><option value="es">Español</option><option value="en">English</option><option value="pt">Português</option><option value="fr">Français</option><option value="it" selected>Italiano</option><option value="de">Deutsch</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="zh">简体中文</option></select></label>
   </div>
 </div></nav>
 
@@ -280,6 +282,11 @@
   <div class="kicker">Multiplayer</div>
   <h2>Gioco <span class="acc">online</span></h2>
   <p class="lead">Il menu MULTIPLAYER si ispira agli sparatutto moderni: un pianeta che gira, la tua carta giocatore, gli amici connessi e le partite recenti, tutto disegnato dentro il gioco.</p>
+  <div class="shots" style="margin-bottom:28px;grid-template-columns:repeat(3,1fr)">
+    <figure><img src="../img/multiplayer.png" alt="Pannello MULTIPLAYER: il tuo profilo e la ricerca" loading="lazy"><figcaption>Pannello MULTIPLAYER: il tuo profilo e la ricerca</figcaption></figure>
+    <figure><img src="../img/ranked.png" alt="Sottomenu RANKED" loading="lazy"><figcaption>Sottomenu RANKED</figcaption></figure>
+    <figure><img src="../img/partida_rapida.png" alt="PARTITA RAPIDA: scegli da FT1 a FT5" loading="lazy"><figcaption>PARTITA RAPIDA: scegli da FT1 a FT5</figcaption></figure>
+  </div>
   <div class="grid">
     <div class="card"><span class="em">⚡</span><h3>Partita rapida</h3><p>Partite casual da FT1 a FT5. Vieni abbinato solo a chi ha scelto lo stesso formato, e alla fine puoi chiedere la rivincita.</p></div>
     <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>Al meglio di 5. Guadagni circa +25 punti e ne perdi circa −20, in base al grado dell'avversario, con +5 se vinci 3-0. Abbandonare a metà conta come sconfitta e, quando sali di grado, hai qualche partita di protezione prima di poter scendere.</p></div>
@@ -503,7 +510,7 @@
   </div>
   <div class="note" style="margin-top:26px">
     <b>Windows dice «PC protetto da Windows»?</b><br>La pagina ora usa <b>https</b> (il lucchetto) con un certificato gratuito di Let's Encrypt: il download viaggia cifrato e arriva esattamente come l'abbiamo caricato.<br><br>Aprendo l'installer, Windows potrebbe mostrare «PC protetto da Windows». Succede perché il programma non ha una firma digitale, che costa ogni anno, non perché abbia virus. Fai clic su <b>Ulteriori informazioni → Esegui comunque</b>.<br><br>Per verificare che il download sia completo e non modificato, confronta la sua impronta SHA-256 con queste:
-    <div style="margin-top:10px;font:12px/1.6 Consolas,monospace;color:#bdb39a;word-break:break-all">SHA-256 Windows: bd2cf9bad23705bb9c7d6230bb05c8a7d93811c39886b55c19c05bbdb211a2e7<br>SHA-256 Linux: b92de56246f74d4bdedfcf49ad26d293d6d75879aef456bcb153cc323761aa0a</div>
+    <div style="margin-top:10px;font:12px/1.6 Consolas,monospace;color:#bdb39a;word-break:break-all">SHA-256 Windows: d43b1d3e385587abe9e8d6d4a7397a6223151562d6de4d9769ff26f5429c9908<br>SHA-256 Linux: cfba38a603d217b6460abff041086c2c613e809e74f7305223f587cd6130257b</div>
   </div>
   <p style="color:var(--mut);font-size:13px;margin-top:14px">Versione 0.06B · build 202612110709. Se il server rileva una versione vecchia, il gioco ti chiede di aggiornare. Se reinstalli nella stessa cartella, il tuo profilo viene conservato.</p></div></section>
 
