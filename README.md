@@ -35,7 +35,16 @@ Un proyecto de fans que convierte a **The King of Fighters 2002** en un juego pe
 <img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/entrenamiento.png" width="300" alt="Entrenamiento">
 </div>
 
-## 🆕 Novedades de la versión 202612131330
+## 🆕 Novedades de la versión 202612131633
+
+- 🌐 **Panel de MULTIPLAYER transparente**: se ve el planeta detrás de tu tarjeta, las pestañas y los submenús.
+- 🔎 **(D) FILTRO** en MULTIPLAYER: busca rivales solo de tu país o continente.
+- 🏆 Submenú **RANKED** con íconos: buscar partida, tabla de rangos, MODO TEATRO y premios de temporada.
+- 🎵 La canción que eliges para el **menú** o el **intro** ya no suena también en las peleas.
+- 🎮 **Linux**: tus controles se guardan y se respetan al jugar en línea.
+- 🔄 El instalador **actualiza solo** tu versión anterior y conserva tu perfil, grabaciones y música.
+
+## 🕘 Versión 202612131330
 
 - 🌐 **MULTIPLAYER renovado**: panel derecho con pestañas (PERFIL, AMIGOS, RECIENTES, MISIONES), submenús con estilo retro como el juego, ícono de rango más grande y el aviso de búsqueda dentro del panel. También en la pantalla de FT y mientras buscas rival.
 - 🌍 **El planeta** ahora tiene un borde de luz que respira, y la TIENDA salió del menú: se compra desde **CUSTOM**.
@@ -60,8 +69,8 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  d43b1d3e385587abe9e8d6d4a7397a6223151562d6de4d9769ff26f5429c9908
-Linux    cfba38a603d217b6460abff041086c2c613e809e74f7305223f587cd6130257b
+Windows  d78406e5383389ae2c51a8141721d8b4ac5dcc1b15b9e0fcc766c1fffaa1f85e
+Linux    73448fcbd9722804b703504a3b1fe296c26db7b62410a2fa3700aff2d13b1485
 ```
 </details>
 
