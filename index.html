@@ -179,6 +179,10 @@
 </style>
 <script>
 (function(){
+  try{if(/[?&]dueno=1/.test(location.search))localStorage.setItem("lakofg_dueno","1")}catch(e){}
+  try{if(document.referrer&&document.referrer.indexOf("lakofg.github.io")<0&&!sessionStorage.getItem("lakofg_ref"))sessionStorage.setItem("lakofg_ref",document.referrer)}catch(e){}
+})();
+(function(){
   var L=["es", "en", "pt", "fr", "it", "de", "ja", "ko", "zh"], actual="es", raiz="./";
   window.irIdioma=function(l,guardar){ if(guardar){try{localStorage.setItem("lakofg_idioma",l)}catch(e){}}
     location.href=raiz+(l==="es"?"":l+"/")+(location.protocol==="file:"?"index.html":"")+location.hash; };
@@ -543,5 +547,18 @@
   <span>2026</span>
 </div></footer>
 
+<script>
+/* aviso de visita (solo en lakofg.github.io): idioma y de dónde llegó, sin datos personales */
+(function(){
+  try{ if(/[?&]dueno=1/.test(location.search)) localStorage.setItem("lakofg_dueno","1"); if(localStorage.getItem("lakofg_dueno")) return; }catch(e){}
+  if(location.hostname.indexOf("github.io")<0) return;
+  setTimeout(function(){
+    var l=(location.pathname.match(/^\/(en|pt|fr|it|de|ja|ko|zh)\//)||[])[1]||"es", r="";
+    try{ r=sessionStorage.getItem("lakofg_ref")||document.referrer||""; }catch(e){ r=document.referrer||""; }
+    r=r.indexOf("lakofg.github.io")>=0?"":r.replace(/^https?:\/\/([^\/?#]+).*$/,"$1");
+    new Image().src="https://179.197.92.187/gh.gif?l="+l+"&r="+encodeURIComponent(r)+"&t="+Date.now();
+  },1500);
+})();
+</script>
 </body>
 </html>
