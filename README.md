@@ -50,7 +50,11 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la versión 202612132129
+## 🆕 Novedades de la versión 202612140928
+
+- 🔒 **Mejoras internas de seguridad y estabilidad.**
+
+## 🕘 Versión 202612132129
 
 - 🖤 **Ícono nuevo** del juego: KOF GLOBAL en caja negra con letras blancas.
 - 🎮 Arreglado: si cerrabas el juego dentro de **CUSTOM**, se perdían tus flechas (arriba, abajo, izquierda, derecha). Ya no pasa.
