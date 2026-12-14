@@ -35,7 +35,14 @@ Un proyecto de fans que convierte a **The King of Fighters 2002** en un juego pe
 <img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/entrenamiento.png" width="300" alt="Entrenamiento">
 </div>
 
-## 🆕 Novedades de la versión 202612132056
+## 🆕 Novedades de la versión 202612132129
+
+- 🖤 **Ícono nuevo** del juego: KOF GLOBAL en caja negra con letras blancas.
+- 🎮 Arreglado: si cerrabas el juego dentro de **CUSTOM**, se perdían tus flechas (arriba, abajo, izquierda, derecha). Ya no pasa.
+- 🧹 Ya no sale el aviso **"Saved state ..."** al buscar partida (Partida rápida y Ranked).
+- 🛒 Precios ajustados en la tienda: **Fuegos** y **Alas de ángel** ahora son épicos; **Tornado** es legendario.
+
+## 🕘 Versión 202612132056
 
 - 🎴 **Tarjetas de jugador nuevas**: los 10 marcos de rango rediseñados (más grandes y con el nombre del rango en letras grandes) y emblemas de rango nuevos. El TOP 1 lleva una corona imperial.
 - 🚩 **23 banderas** para tu tarjeta, gratis (México, Brasil, Argentina, Colombia, Perú, Chile, Estados Unidos, España, Filipinas y más).
