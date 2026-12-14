@@ -35,7 +35,15 @@ Un proyecto de fans que convierte a **The King of Fighters 2002** en un juego pe
 <img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/entrenamiento.png" width="300" alt="Entrenamiento">
 </div>
 
-## 🆕 Novedades de la versión 202612131633
+## 🆕 Novedades de la versión 202612132056
+
+- 🎴 **Tarjetas de jugador nuevas**: los 10 marcos de rango rediseñados (más grandes y con el nombre del rango en letras grandes) y emblemas de rango nuevos. El TOP 1 lleva una corona imperial.
+- 🚩 **23 banderas** para tu tarjeta, gratis (México, Brasil, Argentina, Colombia, Perú, Chile, Estados Unidos, España, Filipinas y más).
+- 🛒 **Tienda de tarjetas** en CUSTOM: 19 marcos animados (Synthwave, Aurora, Tormenta, Espacio...) y 14 emblemas (Corona real, Alas de ángel, un Tornado que avienta una vaca...). Se compran con monedas.
+- 🏷️ En línea, arriba en la selección de luchador sale **el nombre de cada jugador** en lugar de PLAYER 1 / PLAYER 2.
+- 👤 Submenú **TÚ** y **VER PERFIL** renovados, y pantalla de **SCORE** nueva.
+
+## 🕘 Versión 202612131633
 
 - 🌐 **Panel de MULTIPLAYER transparente**: se ve el planeta detrás de tu tarjeta, las pestañas y los submenús.
 - 🔎 **(D) FILTRO** en MULTIPLAYER: busca rivales solo de tu país o continente.
