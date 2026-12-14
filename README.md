@@ -28,12 +28,27 @@ Un proyecto de fans que convierte a **The King of Fighters 2002** en un juego pe
 | 🖥️ **Emulador modificado** | 60 fps exactos, retraso de 16,6 ms a 1,9 ms y menos cuadros perdidos. |
 | 🔒 **Online limpio** | Sin trucos, estados guardados ni pausas en las partidas en línea. |
 | 🎨 **Personalización** | Skins y opciones para que tu luchador sea tuyo. |
+| 🎴 **Tarjetas de jugador** | Marcos y emblemas para tu tarjeta: 23 banderas gratis, y 19 marcos y 14 emblemas en la tienda. |
 
 <div align="center">
 <img src="img/multiplayer.png" width="300" alt="Panel de MULTIPLAYER"> <img src="img/ranked.png" width="300" alt="Submenú RANKED">
 <br>
-<img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/entrenamiento.png" width="300" alt="Entrenamiento">
+<img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/perfil.png" width="300" alt="VER PERFIL">
+<br>
+<img src="img/score.png" width="300" alt="SCORE: historial de partidas"> <img src="img/seleccion.png" width="300" alt="Selección en línea con las tarjetas de los dos jugadores">
+<br>
+<img src="img/custom_marco.png" width="300" alt="CUSTOM: elige tu marco"> <img src="img/custom_emblema.png" width="300" alt="CUSTOM: elige tu emblema">
 </div>
+
+## 🚀 Lo que viene
+
+Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
+
+- 🎨 **Skins nuevas**, hechas a mano en pixel art: es lo siguiente que esperamos meter, en un futuro muy próximo.
+- 🏅 Temporadas de ranked con recompensas.
+- 🖼️ Más marcos y emblemas en la tienda.
+- 🤝 Partida privada con amigos.
+- 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
 ## 🆕 Novedades de la versión 202612132129
 
