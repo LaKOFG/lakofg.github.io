@@ -93,7 +93,9 @@
   .card li{margin:3px 0}
 
   /* RANGOS */
-  .ranks{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+  @media(max-width:760px){.ranks{grid-template-columns:repeat(2,1fr)}}
+  .rank .emb{display:block;width:96px;height:96px;margin:0 auto 10px;image-rendering:pixelated}
   .rank{flex:1 1 120px;text-align:center;padding:18px 10px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
   .badge{width:58px;height:66px;margin:0 auto 10px;clip-path:polygon(50% 0,100% 22%,100% 70%,50% 100%,0 70%,0 22%);
      display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:22px;color:rgba(0,0,0,.55);
@@ -302,15 +304,16 @@
   <h3 style="margin-top:60px;font-size:24px">段位</h3>
   <p class="lead" style="font-size:16px">前 5 场排位赛是定级赛。每个段位有 5 个小段（5 到 1），每个小段 100 分。超过 3500 分进入传奇，世界前 50 名拥有 TOP 50 称号。第 1 名有专属徽章。</p>
   <div class="ranks">
-    <div class="rank"><div class="badge b-madera">木</div><b>木头</b><span>0 – 500</span></div>
-    <div class="rank"><div class="badge b-plata">银</div><b>白银</b><span>501 – 1000</span></div>
-    <div class="rank"><div class="badge b-oro">金</div><b>黄金</b><span>1001 – 1500</span></div>
-    <div class="rank"><div class="badge b-platino">铂</div><b>铂金</b><span>1501 – 2000</span></div>
-    <div class="rank"><div class="badge b-esmeralda">翠</div><b>翡翠</b><span>2001 – 2500</span></div>
-    <div class="rank"><div class="badge b-diamante">◆</div><b>钻石</b><span>2501 – 3000</span></div>
-    <div class="rank"><div class="badge b-retador">⚔</div><b>挑战者</b><span>3001 – 3500</span></div>
-    <div class="rank"><div class="badge b-leyenda">★</div><b>传奇</b><span>+3500</span></div>
-    <div class="rank"><div class="badge b-top">50</div><b>TOP 50</b><span>世界最强</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/madera.gif" alt="" width="96" height="96" loading="lazy"><b>木头</b><span>0 – 500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/plata.gif" alt="" width="96" height="96" loading="lazy"><b>白银</b><span>501 – 1000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/oro.gif" alt="" width="96" height="96" loading="lazy"><b>黄金</b><span>1001 – 1500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/platino.gif" alt="" width="96" height="96" loading="lazy"><b>铂金</b><span>1501 – 2000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/esmeralda.gif" alt="" width="96" height="96" loading="lazy"><b>翡翠</b><span>2001 – 2500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/diamante.gif" alt="" width="96" height="96" loading="lazy"><b>钻石</b><span>2501 – 3000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/retador.gif" alt="" width="96" height="96" loading="lazy"><b>挑战者</b><span>3001 – 3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/leyenda.gif" alt="" width="96" height="96" loading="lazy"><b>传奇</b><span>+3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top50.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 50</b><span>世界最强</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top1.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 1</b><span>世界第一</span></div>
   </div>
 </div></section>
 

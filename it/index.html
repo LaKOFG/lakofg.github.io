@@ -93,7 +93,9 @@
   .card li{margin:3px 0}
 
   /* RANGOS */
-  .ranks{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+  @media(max-width:760px){.ranks{grid-template-columns:repeat(2,1fr)}}
+  .rank .emb{display:block;width:96px;height:96px;margin:0 auto 10px;image-rendering:pixelated}
   .rank{flex:1 1 120px;text-align:center;padding:18px 10px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
   .badge{width:58px;height:66px;margin:0 auto 10px;clip-path:polygon(50% 0,100% 22%,100% 70%,50% 100%,0 70%,0 22%);
      display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:22px;color:rgba(0,0,0,.55);
@@ -302,15 +304,16 @@
   <h3 style="margin-top:60px;font-size:24px">Gradi</h3>
   <p class="lead" style="font-size:16px">Le prime 5 partite RANKED sono di piazzamento. Ogni grado ha 5 divisioni (dalla 5 alla 1) da 100 punti ciascuna. Oltre i 3500 punti arrivi a LEGGENDA, e i 50 migliori del mondo portano il titolo TOP 50. Il numero 1 ha un'insegna tutta sua.</p>
   <div class="ranks">
-    <div class="rank"><div class="badge b-madera">L</div><b>LEGNO</b><span>0 – 500</span></div>
-    <div class="rank"><div class="badge b-plata">A</div><b>ARGENTO</b><span>501 – 1000</span></div>
-    <div class="rank"><div class="badge b-oro">O</div><b>ORO</b><span>1001 – 1500</span></div>
-    <div class="rank"><div class="badge b-platino">PT</div><b>PLATINO</b><span>1501 – 2000</span></div>
-    <div class="rank"><div class="badge b-esmeralda">S</div><b>SMERALDO</b><span>2001 – 2500</span></div>
-    <div class="rank"><div class="badge b-diamante">◆</div><b>DIAMANTE</b><span>2501 – 3000</span></div>
-    <div class="rank"><div class="badge b-retador">⚔</div><b>SFIDANTE</b><span>3001 – 3500</span></div>
-    <div class="rank"><div class="badge b-leyenda">★</div><b>LEGGENDA</b><span>+3500</span></div>
-    <div class="rank"><div class="badge b-top">50</div><b>TOP 50</b><span>i migliori del mondo</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/madera.gif" alt="" width="96" height="96" loading="lazy"><b>LEGNO</b><span>0 – 500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/plata.gif" alt="" width="96" height="96" loading="lazy"><b>ARGENTO</b><span>501 – 1000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/oro.gif" alt="" width="96" height="96" loading="lazy"><b>ORO</b><span>1001 – 1500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/platino.gif" alt="" width="96" height="96" loading="lazy"><b>PLATINO</b><span>1501 – 2000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/esmeralda.gif" alt="" width="96" height="96" loading="lazy"><b>SMERALDO</b><span>2001 – 2500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/diamante.gif" alt="" width="96" height="96" loading="lazy"><b>DIAMANTE</b><span>2501 – 3000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/retador.gif" alt="" width="96" height="96" loading="lazy"><b>SFIDANTE</b><span>3001 – 3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/leyenda.gif" alt="" width="96" height="96" loading="lazy"><b>LEGGENDA</b><span>+3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top50.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 50</b><span>i migliori del mondo</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top1.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 1</b><span>il numero 1 al mondo</span></div>
   </div>
 </div></section>
 

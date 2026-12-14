@@ -93,7 +93,9 @@
   .card li{margin:3px 0}
 
   /* RANGOS */
-  .ranks{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+  @media(max-width:760px){.ranks{grid-template-columns:repeat(2,1fr)}}
+  .rank .emb{display:block;width:96px;height:96px;margin:0 auto 10px;image-rendering:pixelated}
   .rank{flex:1 1 120px;text-align:center;padding:18px 10px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
   .badge{width:58px;height:66px;margin:0 auto 10px;clip-path:polygon(50% 0,100% 22%,100% 70%,50% 100%,0 70%,0 22%);
      display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:22px;color:rgba(0,0,0,.55);
@@ -302,15 +304,16 @@
   <h3 style="margin-top:60px;font-size:24px">ランク</h3>
   <p class="lead" style="font-size:16px">最初の5試合のランクマッチは振り分け戦です。各ランクには100ポイントずつの5段階（5から1）があります。3500ポイントを超えるとLEGENDになり、世界のトップ50人はTOP 50の称号を得ます。1位には専用のバッジがあります。</p>
   <div class="ranks">
-    <div class="rank"><div class="badge b-madera">W</div><b>WOOD</b><span>0 – 500</span></div>
-    <div class="rank"><div class="badge b-plata">S</div><b>SILVER</b><span>501 – 1000</span></div>
-    <div class="rank"><div class="badge b-oro">G</div><b>GOLD</b><span>1001 – 1500</span></div>
-    <div class="rank"><div class="badge b-platino">PT</div><b>PLATINUM</b><span>1501 – 2000</span></div>
-    <div class="rank"><div class="badge b-esmeralda">E</div><b>EMERALD</b><span>2001 – 2500</span></div>
-    <div class="rank"><div class="badge b-diamante">◆</div><b>DIAMOND</b><span>2501 – 3000</span></div>
-    <div class="rank"><div class="badge b-retador">⚔</div><b>CHALLENGER</b><span>3001 – 3500</span></div>
-    <div class="rank"><div class="badge b-leyenda">★</div><b>LEGEND</b><span>+3500</span></div>
-    <div class="rank"><div class="badge b-top">50</div><b>TOP 50</b><span>世界のトッププレイヤー</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/madera.gif" alt="" width="96" height="96" loading="lazy"><b>WOOD</b><span>0 – 500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/plata.gif" alt="" width="96" height="96" loading="lazy"><b>SILVER</b><span>501 – 1000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/oro.gif" alt="" width="96" height="96" loading="lazy"><b>GOLD</b><span>1001 – 1500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/platino.gif" alt="" width="96" height="96" loading="lazy"><b>PLATINUM</b><span>1501 – 2000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/esmeralda.gif" alt="" width="96" height="96" loading="lazy"><b>EMERALD</b><span>2001 – 2500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/diamante.gif" alt="" width="96" height="96" loading="lazy"><b>DIAMOND</b><span>2501 – 3000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/retador.gif" alt="" width="96" height="96" loading="lazy"><b>CHALLENGER</b><span>3001 – 3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/leyenda.gif" alt="" width="96" height="96" loading="lazy"><b>LEGEND</b><span>+3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top50.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 50</b><span>世界のトッププレイヤー</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top1.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 1</b><span>世界ランキング 1 位</span></div>
   </div>
 </div></section>
 

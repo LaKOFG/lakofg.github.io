@@ -93,7 +93,9 @@
   .card li{margin:3px 0}
 
   /* RANGOS */
-  .ranks{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+  .ranks{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+  @media(max-width:760px){.ranks{grid-template-columns:repeat(2,1fr)}}
+  .rank .emb{display:block;width:96px;height:96px;margin:0 auto 10px;image-rendering:pixelated}
   .rank{flex:1 1 120px;text-align:center;padding:18px 10px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
   .badge{width:58px;height:66px;margin:0 auto 10px;clip-path:polygon(50% 0,100% 22%,100% 70%,50% 100%,0 70%,0 22%);
      display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:22px;color:rgba(0,0,0,.55);
@@ -302,15 +304,16 @@
   <h3 style="margin-top:60px;font-size:24px">Ranks</h3>
   <p class="lead" style="font-size:16px">As primeiras 5 partidas RANKED são de classificação. Cada rank tem 5 divisões (da 5 à 1) de 100 pontos cada. Passando de 3500 pontos você chega a LENDA, e os 50 melhores do mundo levam o título TOP 50. O número 1 tem sua própria insígnia.</p>
   <div class="ranks">
-    <div class="rank"><div class="badge b-madera">M</div><b>MADEIRA</b><span>0 – 500</span></div>
-    <div class="rank"><div class="badge b-plata">P</div><b>PRATA</b><span>501 – 1000</span></div>
-    <div class="rank"><div class="badge b-oro">O</div><b>OURO</b><span>1001 – 1500</span></div>
-    <div class="rank"><div class="badge b-platino">PT</div><b>PLATINA</b><span>1501 – 2000</span></div>
-    <div class="rank"><div class="badge b-esmeralda">E</div><b>ESMERALDA</b><span>2001 – 2500</span></div>
-    <div class="rank"><div class="badge b-diamante">◆</div><b>DIAMANTE</b><span>2501 – 3000</span></div>
-    <div class="rank"><div class="badge b-retador">⚔</div><b>DESAFIANTE</b><span>3001 – 3500</span></div>
-    <div class="rank"><div class="badge b-leyenda">★</div><b>LENDA</b><span>+3500</span></div>
-    <div class="rank"><div class="badge b-top">50</div><b>TOP 50</b><span>os melhores do mundo</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/madera.gif" alt="" width="96" height="96" loading="lazy"><b>MADEIRA</b><span>0 – 500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/plata.gif" alt="" width="96" height="96" loading="lazy"><b>PRATA</b><span>501 – 1000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/oro.gif" alt="" width="96" height="96" loading="lazy"><b>OURO</b><span>1001 – 1500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/platino.gif" alt="" width="96" height="96" loading="lazy"><b>PLATINA</b><span>1501 – 2000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/esmeralda.gif" alt="" width="96" height="96" loading="lazy"><b>ESMERALDA</b><span>2001 – 2500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/diamante.gif" alt="" width="96" height="96" loading="lazy"><b>DIAMANTE</b><span>2501 – 3000</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/retador.gif" alt="" width="96" height="96" loading="lazy"><b>DESAFIANTE</b><span>3001 – 3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/leyenda.gif" alt="" width="96" height="96" loading="lazy"><b>LENDA</b><span>+3500</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top50.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 50</b><span>os melhores do mundo</span></div>
+    <div class="rank"><img class="emb" src="../img/rangos/top1.gif" alt="" width="96" height="96" loading="lazy"><b>TOP 1</b><span>o número 1 do mundo</span></div>
   </div>
 </div></section>
 
