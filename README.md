@@ -50,7 +50,7 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la versión 202612181824
+## 🆕 Novedades de la versión 202612181944
 
 - ⬇️ **Actualiza desde el juego**: si hay una versión nueva, al entrar a MULTIPLAYER el juego te pregunta si quieres actualizar. Se descarga ahí mismo (con su barra), cierras el juego, lo vuelves a abrir y se instala solo. Tu perfil, tus controles y tu música se quedan igual. *(Esta vez hay que actualizar a mano una última vez: desde esta versión ya se hace dentro del juego.)*
 - 💾 El instalador guarda **una copia de tus ROMs** en la carpeta del juego: aunque después muevas o borres las tuyas, las actualizaciones siguen funcionando.
