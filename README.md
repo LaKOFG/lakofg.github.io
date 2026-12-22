@@ -50,7 +50,15 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la versión 202612182112
+## 🆕 Novedades de la 0.08B (202612220445)
+
+- 📱 **Android**: LaKOFG ya se juega en el celular, y pelea en línea contra PC. Botones en pantalla que acomodas a tu gusto, o tu propio control.
+- 🥊 **COMBOS** (en MULTIPLAYER): graba tu combo y mándalo; si lo aprobamos ganas 3 monedas del juego. Mira los de otros, ponlos más lentos y practícalos paso a paso.
+- ⭐ **Estrellas y mejor combo del mes**, con el nombre de quien lo hizo, y tabla de creadores.
+- 🌸 **Athena con su aspecto de KOF 2003.** Ella y **Angel Glitch** son gratis por ahora, también en línea.
+- 🔁 Mejoras en la revancha en línea, en los controles y varios arreglos.
+
+## 🕘 Versión 202612182112
 
 - ⬇️ **Actualiza desde el juego**: si hay una versión nueva, al entrar a MULTIPLAYER el juego te pregunta si quieres actualizar. Se descarga ahí mismo (con su barra), cierras el juego, lo vuelves a abrir y se instala solo. Tu perfil, tus controles y tu música se quedan igual. *(Esta vez hay que actualizar a mano una última vez: desde esta versión ya se hace dentro del juego.)*
 - 💾 El instalador guarda **una copia de tus ROMs** en la carpeta del juego: aunque después muevas o borres las tuyas, las actualizaciones siguen funcionando.
@@ -97,8 +105,9 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 
 | Sistema | Descarga | Tamaño |
 |---|---|---|
-| 🪟 **Windows** | **[LaKOFG_Instalador_Windows.zip](https://179.197.92.187/descargas/LaKOFG_Instalador_Windows.zip)** | 376 MB |
-| 🐧 **Linux** | **[LaKOFG_Instalador_Linux.tar.gz](https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz)** | 307 MB |
+| 🪟 **Windows** | **[LaKOFG_Instalador_Windows.zip](https://179.197.92.187/descargas/LaKOFG_Instalador_Windows.zip)** | 389 MB |
+| 🐧 **Linux** | **[LaKOFG_Instalador_Linux.tar.gz](https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz)** | 320 MB |
+| 🤖 **Android** | **[LaKOFG_Android.apk](https://179.197.92.187/descargas/LaKOFG_Android.apk)** | 69 MB |
 
 Las descargas salen del servidor oficial del proyecto, el mismo que hace funcionar el juego en línea, con conexión segura (https).
 
@@ -108,8 +117,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  d78406e5383389ae2c51a8141721d8b4ac5dcc1b15b9e0fcc766c1fffaa1f85e
-Linux    73448fcbd9722804b703504a3b1fe296c26db7b62410a2fa3700aff2d13b1485
+Windows  a801452d17f96618f32005c869c5318908d88be0a080e81282312025b917496d
+Linux    0c96f3b63b9e0b3b3d19096e024c62309948af13e51a99f568be7e203f0cba9b
+Android  b3decd1c442a0fd608dfcb1d9250c7bd95fd70d2940a233505e00965a0a80edb
 ```
 </details>
 
