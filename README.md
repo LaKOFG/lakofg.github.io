@@ -50,7 +50,7 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.08B (202612221433)
+## 🆕 Novedades de la 0.08B (202612221523)
 
 - 📱 **Android**: LaKOFG ya se juega en el celular, y pelea en línea contra PC. Botones en pantalla que acomodas a tu gusto, o tu propio control.
 - 🥊 **COMBOS** (en MULTIPLAYER): graba tu combo y mándalo; si lo aprobamos ganas 3 monedas del juego. Mira los de otros, ponlos más lentos y practícalos paso a paso.
@@ -120,9 +120,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  ded94fde02702b411a53abe238613b4a323a59daea6bce152a83f689f24aa7ef
-Linux    e28c16de95c660ea1565a99b6e9ccc54f1430988f78b26cb4959d62a61499030
-Android  1fc39f18bb2fb5dd708de12d99cdfb5907bd720ee5c1ae82cdc0843ee8df395e
+Windows  534058b50bd5e58b6c308fcd8ab0ae28c51bb3e3882a878343c33eba919bd295
+Linux    1802578e40421886538f56eb53c3880776080a3d1e4070e5a51a77283701798b
+Android  b4115758fd3d5a9168a748251f12524a3b12183b049f7f9042ad2ff939a9c950
 ```
 </details>
 
