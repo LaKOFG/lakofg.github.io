@@ -50,12 +50,13 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.08B (202612220445)
+## 🆕 Novedades de la 0.08B (202612221400)
 
 - 📱 **Android**: LaKOFG ya se juega en el celular, y pelea en línea contra PC. Botones en pantalla que acomodas a tu gusto, o tu propio control.
 - 🥊 **COMBOS** (en MULTIPLAYER): graba tu combo y mándalo; si lo aprobamos ganas 3 monedas del juego. Mira los de otros, ponlos más lentos y practícalos paso a paso.
 - ⭐ **Estrellas y mejor combo del mes**, con el nombre de quien lo hizo, y tabla de creadores.
 - 🌸 **Athena con su aspecto de KOF 2003.** Ella y **Angel Glitch** son gratis por ahora, también en línea.
+- 🥋 El **entrenamiento local** recupera su menú completo: CAJAS, ESCAPE, VELOCIDAD y PODER LLENO. Las opciones de grabar combos quedan solo en COMBOS.
 - 🔁 Mejoras en la revancha en línea, en los controles y varios arreglos.
 
 ## 🕘 Versión 202612182112
@@ -109,6 +110,8 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 | 🐧 **Linux** | **[LaKOFG_Instalador_Linux.tar.gz](https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz)** | 320 MB |
 | 🤖 **Android** | **[LaKOFG_Android.apk](https://179.197.92.187/descargas/LaKOFG_Android.apk)** | 69 MB |
 
+**¿No abre la descarga?** Usa la descarga alternativa, son los mismos archivos guardados en GitHub: [Windows](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Instalador_Windows.zip) · [Linux](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Instalador_Linux.tar.gz) · [Android](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Android.apk)
+
 Las descargas salen del servidor oficial del proyecto, el mismo que hace funcionar el juego en línea, con conexión segura (https).
 
 > **¿Windows dice «Windows protegió su PC»?** El instalador no tiene firma digital, que cuesta dinero cada año. No significa que tenga virus. Presiona **Más información → Ejecutar de todas formas**.
@@ -117,9 +120,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  a801452d17f96618f32005c869c5318908d88be0a080e81282312025b917496d
-Linux    0c96f3b63b9e0b3b3d19096e024c62309948af13e51a99f568be7e203f0cba9b
-Android  92bdf0bc25534e16f41db217824a7673a0a59933d29ccdf64605c302cf3aec6b
+Windows  b649ef9bfa8e05f860f4b888454428b8ed5e7c87d31aa7402ba622ca0f47ee88
+Linux    a590d3f764b48e404810366ce0e4849b04084a25429ae58ebd63967f0ef24cdc
+Android  67aca553a4036849ec23d20f0d21216808620bb2a2067b7639fdd1ebbe31336b
 ```
 </details>
 
