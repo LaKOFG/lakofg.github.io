@@ -119,7 +119,7 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 ```
 Windows  a801452d17f96618f32005c869c5318908d88be0a080e81282312025b917496d
 Linux    0c96f3b63b9e0b3b3d19096e024c62309948af13e51a99f568be7e203f0cba9b
-Android  b3decd1c442a0fd608dfcb1d9250c7bd95fd70d2940a233505e00965a0a80edb
+Android  e9918f3c5ed7ed75c3a248fb5d1d60dfb9f0fd49926f510dd2d0c7c096632d4d
 ```
 </details>
 
