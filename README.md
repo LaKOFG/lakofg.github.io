@@ -50,10 +50,14 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.08B (202612221523)
+## 🆕 Novedades de la 0.08B (202612241244)
 
+- 💡 **Luz y sombras nuevas en los escenarios**: cada mapa se ilumina según su hora y sus faroles, y la sombra de los peleadores cae según esa luz.
+- 🚀 **Android más ligero**: MULTIPLAYER y las peleas van más fluidos, sobre todo en celulares modestos.
+- 🎯 **Practicar combos con libertad**: si fallas, un aviso pequeño te lo dice y sigues jugando; tú decides cuándo volver a intentar.
+- 👑 **Creadores del mes**: los 20 mejores creadores de combos ganan monedas cada mes, y el primero estrena la corona.
 - 📱 **Android**: LaKOFG ya se juega en el celular, y pelea en línea contra PC. Botones en pantalla que acomodas a tu gusto, o tu propio control.
-- 🥊 **COMBOS** (en MULTIPLAYER): graba tu combo y mándalo; si lo aprobamos ganas 3 monedas del juego. Mira los de otros, ponlos más lentos y practícalos paso a paso.
+- 🥊 **COMBOS** (en MULTIPLAYER): graba tu combo y mándalo; si lo aprobamos ganas de 2 a 10 monedas del juego, según su dificultad. Mira los de otros, ponlos más lentos y practícalos paso a paso.
 - ⭐ **Estrellas y mejor combo del mes**, con el nombre de quien lo hizo, y tabla de creadores.
 - 🌸 **Athena con su aspecto de KOF 2003.** Ella y **Angel Glitch** son gratis por ahora, también en línea.
 - 🥋 El **entrenamiento local** recupera su menú completo: CAJAS, ESCAPE, VELOCIDAD y PODER LLENO. Las opciones de grabar combos quedan solo en COMBOS.
@@ -120,9 +124,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  534058b50bd5e58b6c308fcd8ab0ae28c51bb3e3882a878343c33eba919bd295
-Linux    1802578e40421886538f56eb53c3880776080a3d1e4070e5a51a77283701798b
-Android  b4115758fd3d5a9168a748251f12524a3b12183b049f7f9042ad2ff939a9c950
+Windows  490e1f461fbae98d74ac886d0db91fd3548c1b8fc363d2bb6686b35a196ad0b1
+Linux    52c7640b9ccfb6f99f6402dfebc2abd2c4436f888b48e81bd5eaa54b40ea5621
+Android  9e26cbe838b7c7c5c9d5cca6ce6243cc68ce1c611577e64fb0b8d0ef47bfcdf2
 ```
 </details>
 
