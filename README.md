@@ -50,7 +50,7 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.08B (202612250529)
+## 🆕 Novedades de la 0.08B (202612260317)
 
 - 💡 **Luz y sombras nuevas en los escenarios**: cada mapa se ilumina según su hora y sus faroles, y la sombra de los peleadores cae según esa luz.
 - 🚀 **Android más ligero**: MULTIPLAYER y las peleas van más fluidos, sobre todo en celulares modestos.
@@ -124,9 +124,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  483756097a306f12d8194df86e4176144795b50f401dad6f44128a1e9eee01cf
-Linux    cb03f1891b473d6c85c5eaff82b18a2b17c85b5e7b21294c85907a312cdfa554
-Android  47c89a2e80e2b82e095c058f065fcb7c1317584a94a68b510a7110e749eff45c
+Windows  064fda064776b02112aac719174834208c554753a49e454b24a08d2e8fa45d15
+Linux    786d0545d7cb63c196d42a6a9f93fe4efa66d89ac36a9b4016a3ab4e68265bce
+Android  0a44c03f5dd82cdfe5a7359883f6838bef7170f9fbf8e31ed9a9491cde91f369
 ```
 </details>
 
