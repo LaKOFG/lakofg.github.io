@@ -124,7 +124,7 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  064fda064776b02112aac719174834208c554753a49e454b24a08d2e8fa45d15
+Windows  2a04a6602788c915e04d1bfa09d47a4e9c303ddac3a51918a26b2908c7b2ba43
 Linux    786d0545d7cb63c196d42a6a9f93fe4efa66d89ac36a9b4016a3ab4e68265bce
 Android  0a44c03f5dd82cdfe5a7359883f6838bef7170f9fbf8e31ed9a9491cde91f369
 ```
