@@ -49,8 +49,11 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09B (202612292229)
+## 🆕 Novedades de la 0.09B (202612300354)
 
+- ⬇️ **Actualizaciones chicas**: a partir de esta versión, cuando solo cambien los programas del juego se baja nada más lo que cambió, en PC y en Android. Si cambian los dibujos o la música, todavía se baja completa.
+- 📺 **LIVE corregido**: la pelea carga aunque entres a la mitad o vuelvas a entrar, y ya no se desincroniza.
+- 🥊 El agarre de Terry (KOF 2003) quedó con la pose de Terry de 2002.
 - 👥 **SALA para 3 jugadores**: 1 contra 1, 2 contra 1 o por turnos, y entre dos salas, hasta 3 contra 3. Los que esperan ven la pelea. Invitas, retas (FT2, FT3 o sin límite) o entras con código.
 - 🏆 **Grupos de hasta 24 y torneos**: quien crea el torneo elige qué rondas se pelean al mismo tiempo y cuáles van por turno.
 - 🏴 **Clanes**: 4 letras junto a tu nombre, GUERRA DE CLANES, RANKED DE CLANES y tabla.
@@ -135,9 +138,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  e939f766953150f13f38b93ef98b5d0fcdb8060a43969021df56f1a7068133d3
-Linux    e4cf78fc366547671cd772976f9ec32efa58e58dc8fa9fdb27a973086d1f4b8f
-Android  013c3ef3215baac43914c07e21155cb0ff29bd1082b87b01fdd7e768c2197c8d
+Windows  4ebab0aedbe11387b9c3ab380d2eb9ed515f23c29cb191c826233d4052a791ea
+Linux    1278f3f838643dd9d8eb4be50ef01da7ff34f89c9463d8137264a79562b49d29
+Android  e7d094b3f0c7e4f8c3effccabe6d79c621e64876e3867d5e3202ab956b8ead2d
 ```
 </details>
 
