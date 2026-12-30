@@ -33,7 +33,7 @@ Un proyecto de fans que convierte a **The King of Fighters 2002** en un juego pe
 <div align="center">
 <img src="img/multiplayer.png" width="300" alt="Panel de MULTIPLAYER"> <img src="img/ranked.png" width="300" alt="Submenú RANKED">
 <br>
-<img src="img/partida_rapida.png" width="300" alt="Partida rápida FT1 a FT5"> <img src="img/perfil.png" width="300" alt="VER PERFIL">
+<img src="img/partida_rapida.png" width="300" alt="Partida rápida FT2 a FT4"> <img src="img/perfil.png" width="300" alt="VER PERFIL">
 <br>
 <img src="img/score.png" width="300" alt="SCORE: historial de partidas"> <img src="img/seleccion.png" width="300" alt="Selección en línea con las tarjetas de los dos jugadores">
 <br>
@@ -47,10 +47,21 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🎨 **Skins nuevas**, hechas a mano en pixel art: es lo siguiente que esperamos meter, en un futuro muy próximo.
 - 🏅 Temporadas de ranked con recompensas.
 - 🖼️ Más marcos y emblemas en la tienda.
-- 🤝 Partida privada con amigos.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.08B (202612260317)
+## 🆕 Novedades de la 0.09B (202612292229)
+
+- 👥 **SALA para 3 jugadores**: 1 contra 1, 2 contra 1 o por turnos, y entre dos salas, hasta 3 contra 3. Los que esperan ven la pelea. Invitas, retas (FT2, FT3 o sin límite) o entras con código.
+- 🏆 **Grupos de hasta 24 y torneos**: quien crea el torneo elige qué rondas se pelean al mismo tiempo y cuáles van por turno.
+- 🏴 **Clanes**: 4 letras junto a tu nombre, GUERRA DE CLANES, RANKED DE CLANES y tabla.
+- 📺 **LIVE**: mira peleas en vivo con 10 segundos de retraso. Guarda la pelea completa o los últimos 15 segundos en tu **GALERÍA**.
+- 🔔 Si te invitan o te retan, el aviso sale arriba de la pantalla, estés donde estés en el juego.
+- 🥊 **Terry y Billy de KOF 2003, y Athena de KOF XI.** Ellos y NAMELESS se mueven con muchos más dibujos.
+- 🔥 **Estilos nuevos para tu MAX** (HIELO, ALMAS, MARIPOSAS, PLANETAS y TALISMANES) y **logotipos** para tu tarjeta, muchos en movimiento.
+- 🏟️ **8 escenarios de KOF XI**, y la música de la selección de KOF 98.
+- 🔊 **Menú de volumen** con su propio botón, y tus canciones suenan todas al mismo nivel.
+
+## 🕘 Versión 0.08B (202612260317)
 
 - 💡 **Luz y sombras nuevas en los escenarios**: cada mapa se ilumina según su hora y sus faroles, y la sombra de los peleadores cae según esa luz.
 - 🚀 **Android más ligero**: MULTIPLAYER y las peleas van más fluidos, sobre todo en celulares modestos.
@@ -110,9 +121,9 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 
 | Sistema | Descarga | Tamaño |
 |---|---|---|
-| 🪟 **Windows** | **[LaKOFG_Instalador_Windows.zip](https://179.197.92.187/descargas/LaKOFG_Instalador_Windows.zip)** | 389 MB |
-| 🐧 **Linux** | **[LaKOFG_Instalador_Linux.tar.gz](https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz)** | 320 MB |
-| 🤖 **Android** | **[LaKOFG_Android.apk](https://179.197.92.187/descargas/LaKOFG_Android.apk)** | 69 MB |
+| 🪟 **Windows** | **[LaKOFG_Instalador_Windows.zip](https://179.197.92.187/descargas/LaKOFG_Instalador_Windows.zip)** | 404 MB |
+| 🐧 **Linux** | **[LaKOFG_Instalador_Linux.tar.gz](https://179.197.92.187/descargas/LaKOFG_Instalador_Linux.tar.gz)** | 335 MB |
+| 🤖 **Android** | **[LaKOFG_Android.apk](https://179.197.92.187/descargas/LaKOFG_Android.apk)** | 86 MB |
 
 **¿No abre la descarga?** Usa la descarga alternativa, son los mismos archivos guardados en GitHub: [Windows](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Instalador_Windows.zip) · [Linux](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Instalador_Linux.tar.gz) · [Android](https://github.com/LaKOFG/lakofg.github.io/releases/latest/download/LaKOFG_Android.apk)
 
@@ -124,9 +135,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  2a04a6602788c915e04d1bfa09d47a4e9c303ddac3a51918a26b2908c7b2ba43
-Linux    786d0545d7cb63c196d42a6a9f93fe4efa66d89ac36a9b4016a3ab4e68265bce
-Android  0a44c03f5dd82cdfe5a7359883f6838bef7170f9fbf8e31ed9a9491cde91f369
+Windows  e939f766953150f13f38b93ef98b5d0fcdb8060a43969021df56f1a7068133d3
+Linux    e4cf78fc366547671cd772976f9ec32efa58e58dc8fa9fdb27a973086d1f4b8f
+Android  013c3ef3215baac43914c07e21155cb0ff29bd1082b87b01fdd7e768c2197c8d
 ```
 </details>
 
