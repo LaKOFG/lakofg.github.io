@@ -49,8 +49,12 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09B (202612300354)
+## 🆕 Novedades de la 0.09B (202612301900)
 
+- 🌎 **Los jugadores se encuentran entre idiomas**: español, inglés, portugués, francés, italiano y alemán ya buscan rival juntos, también en salas, torneos y LIVE.
+- 🔔 **Aviso nuevo**: el juego te dice cuando alguien está buscando rival. Los avisos ya no quedan tapados en MULTIPLAYER.
+- 🏆 Los torneos siguen donde iban si el servidor se reinicia, y ya no se detienen si se va el líder.
+- 📖 CÓMO JUGAR tiene una página nueva sobre la SALA.
 - ⬇️ **Actualizaciones chicas**: a partir de esta versión, cuando solo cambien los programas del juego se baja nada más lo que cambió, en PC y en Android. Si cambian los dibujos o la música, todavía se baja completa.
 - 📺 **LIVE corregido**: la pelea carga aunque entres a la mitad o vuelvas a entrar, y ya no se desincroniza.
 - 🥊 El agarre de Terry (KOF 2003) quedó con la pose de Terry de 2002.
@@ -138,9 +142,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  4ebab0aedbe11387b9c3ab380d2eb9ed515f23c29cb191c826233d4052a791ea
-Linux    1278f3f838643dd9d8eb4be50ef01da7ff34f89c9463d8137264a79562b49d29
-Android  e7d094b3f0c7e4f8c3effccabe6d79c621e64876e3867d5e3202ab956b8ead2d
+Windows  5a333b94669e0282db517e23286fb51e1f1fdb257b7bff5f42802320b94cdac2
+Linux    4fdd4bc006975c5329e954244a9a6ebebddd59a6d1051c51f10b53be14a80ad3
+Android  22e507e87851c9dd57abcfa142b8e36838f831b5790ee9114f1909e96fea8823
 ```
 </details>
 
