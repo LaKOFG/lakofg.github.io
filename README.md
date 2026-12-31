@@ -49,8 +49,9 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09BP (202612311610)
+## 🆕 Novedades de la 0.09BP (202612311642)
 
+- 💻 **También en PC**: a partir de esta versión, cuando cambien los dibujos o los personajes se baja solo lo que cambió, en Windows y en Linux.
 - 🌌 **Dos universos, NORMAL y PLUS**: cada lado tiene su gente en línea, sus salas y su LIVE. El juego te dice en qué lado están tus amigos.
 - 🏅 **RANKED PLUS aparte**: en PLUS todos empiezan de cero, con su propio rango y su propia tabla. Lo que tienes en NORMAL no cambia.
 - ⬇️ Si ya tenías la 0.09BP, esta actualización pesa menos de 1 MB.
@@ -151,9 +152,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  50d75fc5069761582d068e9f3f2bfef5ffb274ba291ef18a344e5b0694447a42
-Linux    395a60882912e9e3771409d68a9950515f463c60312d2972422fb93ece1eabd1
-Android  dbbc79dc533e1e0c0a392c013f0e2a9c5bd1b7d51614a32d7878eb68ddbb956e
+Windows  96c504a881dc4b26e70d6465ac761b98ba4817facb8e907af8a2d69b20a96a1e
+Linux    b6c19f042f7ac501619f98386cc69e9e178856b5e8b1c7c62ac4b56bb82aa7d2
+Android  8b62ca7a1165da706e1b7e5b5227b93f9dcc830974106a7e22b7495a53c1e74b
 ```
 </details>
 
