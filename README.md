@@ -49,15 +49,17 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09BP (202612311410)
+## 🆕 Novedades de la 0.09BP (202612311610)
 
+- 🌌 **Dos universos, NORMAL y PLUS**: cada lado tiene su gente en línea, sus salas y su LIVE. El juego te dice en qué lado están tus amigos.
+- 🏅 **RANKED PLUS aparte**: en PLUS todos empiezan de cero, con su propio rango y su propia tabla. Lo que tienes en NORMAL no cambia.
+- ⬇️ Si ya tenías la 0.09BP, esta actualización pesa menos de 1 MB.
 - ➕ **MODO PLUS**: MULTIPLAYER pregunta NORMAL o PLUS. En PLUS cada golpe llena una barra y hay una barra extra para el counter y para pasarse rodando. Tiene su PARTIDA RÁPIDA, RANKED, SALA y LIVE.
 - 🔁 **Sala por turnos sin salir del juego**: el que gana se queda con su equipo y el siguiente entra directo a elegir. Siempre a 1.
 - 🔎 **Una sola fila de FT2 a FT4**: si no hay nadie con tu mismo FT, te junta con quien busque otro y se juega el más corto.
 - 👁 Se ve el nombre de cada quien en la pelea, y un ojo avisa cuando te están mirando.
 - 🏟 Los escenarios de KOF XI ya se mueven, e Italia tiene día, tarde y noche.
 - 🥊 Poses de victoria corregidas en los personajes nuevos. Mirar una pelea larga ya no te desconecta.
-- ⬇️ Esta actualización se baja completa, porque cambiaron los dibujos.
 - 🌎 **Los jugadores se encuentran entre idiomas**: español, inglés, portugués, francés, italiano y alemán ya buscan rival juntos, también en salas, torneos y LIVE.
 - 🔔 **Aviso nuevo**: el juego te dice cuando alguien está buscando rival. Los avisos ya no quedan tapados en MULTIPLAYER.
 - 🏆 Los torneos siguen donde iban si el servidor se reinicia, y ya no se detienen si se va el líder.
@@ -149,9 +151,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  17c9f919aa1789de7099dd1a3be1a87315e58b343b50666c2dd90aea2e5ea9b5
-Linux    7d9aaba36bb6da884d15b3c3700ad67990dd4087bb33a338198307059c7b8519
-Android  607e84e262d5aa5f6401b7bc0981ebe3aa399b8cdc9b0ce33b5466198555f896
+Windows  50d75fc5069761582d068e9f3f2bfef5ffb274ba291ef18a344e5b0694447a42
+Linux    395a60882912e9e3771409d68a9950515f463c60312d2972422fb93ece1eabd1
+Android  dbbc79dc533e1e0c0a392c013f0e2a9c5bd1b7d51614a32d7878eb68ddbb956e
 ```
 </details>
 
