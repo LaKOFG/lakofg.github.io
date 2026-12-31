@@ -49,8 +49,15 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09B (202612301900)
+## 🆕 Novedades de la 0.09BP (202612311410)
 
+- ➕ **MODO PLUS**: MULTIPLAYER pregunta NORMAL o PLUS. En PLUS cada golpe llena una barra y hay una barra extra para el counter y para pasarse rodando. Tiene su PARTIDA RÁPIDA, RANKED, SALA y LIVE.
+- 🔁 **Sala por turnos sin salir del juego**: el que gana se queda con su equipo y el siguiente entra directo a elegir. Siempre a 1.
+- 🔎 **Una sola fila de FT2 a FT4**: si no hay nadie con tu mismo FT, te junta con quien busque otro y se juega el más corto.
+- 👁 Se ve el nombre de cada quien en la pelea, y un ojo avisa cuando te están mirando.
+- 🏟 Los escenarios de KOF XI ya se mueven, e Italia tiene día, tarde y noche.
+- 🥊 Poses de victoria corregidas en los personajes nuevos. Mirar una pelea larga ya no te desconecta.
+- ⬇️ Esta actualización se baja completa, porque cambiaron los dibujos.
 - 🌎 **Los jugadores se encuentran entre idiomas**: español, inglés, portugués, francés, italiano y alemán ya buscan rival juntos, también en salas, torneos y LIVE.
 - 🔔 **Aviso nuevo**: el juego te dice cuando alguien está buscando rival. Los avisos ya no quedan tapados en MULTIPLAYER.
 - 🏆 Los torneos siguen donde iban si el servidor se reinicia, y ya no se detienen si se va el líder.
@@ -142,9 +149,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  5a333b94669e0282db517e23286fb51e1f1fdb257b7bff5f42802320b94cdac2
-Linux    4fdd4bc006975c5329e954244a9a6ebebddd59a6d1051c51f10b53be14a80ad3
-Android  22e507e87851c9dd57abcfa142b8e36838f831b5790ee9114f1909e96fea8823
+Windows  17c9f919aa1789de7099dd1a3be1a87315e58b343b50666c2dd90aea2e5ea9b5
+Linux    7d9aaba36bb6da884d15b3c3700ad67990dd4087bb33a338198307059c7b8519
+Android  607e84e262d5aa5f6401b7bc0981ebe3aa399b8cdc9b0ce33b5466198555f896
 ```
 </details>
 
