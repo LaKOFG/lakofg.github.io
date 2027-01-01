@@ -49,8 +49,13 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09BP (202612311754)
+## 🆕 Novedades de la 0.09BP (202612311945)
 
+- 🥋 **ENTRENAMIENTO PLUS**: practica las reglas de PLUS sin rival, dentro de MULTIPLAYER PLUS.
+- 📱 **Android**: puedes cambiar la palanca por una cruceta y hacer los botones mucho más transparentes.
+- 💻 **Computadoras modestas**: el juego usa mucha menos memoria y se aligera solo cuando hace falta.
+- 📺 **LIVE más parejo**: si los que pelean van lentos, la imagen ya no se congela a cada rato.
+- 🛠️ HACER COMBOS ya no se queda atorado al abrir.
 - 🎨 **CUSTOM por separado**: lo que compras en NORMAL se queda en NORMAL y lo de PLUS en PLUS. Tus monedas son las mismas en los dos lados.
 - 👕 **TERRY 2003, BILLY 2003 y ATHENA XI** ya salen en CUSTOM > SKINS, gratis por ahora.
 - 💻 **También en PC**: a partir de esta versión, cuando cambien los dibujos o los personajes se baja solo lo que cambió, en Windows y en Linux.
@@ -154,9 +159,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  f27fac4835bd973a5b8aac2f3a00858813ecbda7e5b1d4f04e20b49cce60888e
-Linux    f984e7d6aae196d32f17b88f9d38157b36e62843a9b8ee7e8be38ebf80b26fe3
-Android  ab4ab4b5543b2a157255db5175eae8914721ccbd13016cedfa27e759131d6207
+Windows  6f4643b72e5e394f134240fe76b1aa4445a0ec371c54f2668fe7ae23478b6c2c
+Linux    bbb569495a62826de0b9020477d96c5cc239a642af883f1ea7aadbc2b1f27e0e
+Android  466c350be68135dabb47d08ab0415d21332cae25f34ac63dfaf92c1d176c3b66
 ```
 </details>
 
