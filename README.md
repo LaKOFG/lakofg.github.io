@@ -49,7 +49,7 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09BP (202612311945)
+## 🆕 Novedades de la 0.09BP (202612312251)
 
 - 🥋 **ENTRENAMIENTO PLUS**: practica las reglas de PLUS sin rival, dentro de MULTIPLAYER PLUS.
 - 📱 **Android**: puedes cambiar la palanca por una cruceta y hacer los botones mucho más transparentes.
@@ -159,9 +159,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  6f4643b72e5e394f134240fe76b1aa4445a0ec371c54f2668fe7ae23478b6c2c
-Linux    bbb569495a62826de0b9020477d96c5cc239a642af883f1ea7aadbc2b1f27e0e
-Android  466c350be68135dabb47d08ab0415d21332cae25f34ac63dfaf92c1d176c3b66
+Windows  3d38654ca313c3410b6cdc8b6c08b4efbf5bce2720f56a6b6f2d8dc6c4ba68fd
+Linux    7ad658e7be6d0e7d0bd09e6bb0afa088241db3f51dcfbf487e8d8c4d3a9dfc17
+Android  57d0148d5b9e5bde727f86d6c196872d7c03864c9a279def2d4aba32681bb605
 ```
 </details>
 
