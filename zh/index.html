@@ -160,6 +160,12 @@
   .shots figure:hover{border-color:rgba(242,193,78,.5);transform:translateY(-2px)}
   .shots img{display:block;width:100%;aspect-ratio:320/224;image-rendering:pixelated}
   .shots figcaption{padding:8px 12px;font-size:13px;color:var(--mut)}
+  .shots.s3{grid-template-columns:repeat(3,1fr)}
+  .shots.s2{grid-template-columns:repeat(2,1fr)}
+  .shots .ancha{aspect-ratio:1200/554;image-rendering:auto}
+  .shots .corta{object-fit:cover;object-position:top}
+  @media(max-width:900px){.shots.s3{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.shots.s2{grid-template-columns:1fr}}
 
   /* LEGAL */
   .legal{background:var(--bg2)}
@@ -220,7 +226,7 @@
 
 <!-- HERO -->
 <header class="hero"><div class="wrap">
-  <div class="kicker">粉丝项目 · 版本 0.09B</div>
+  <div class="kicker">粉丝项目 · 版本 0.09BP</div>
   <h1>La<span class="r">KOF</span>G<span class="g">La KOF Global</span></h1>
   <p>一款竞技化、精心打磨、支持在线对战的<b>拳皇 2002</b>。真正以 60 帧运行，加入了全新菜单、排位赛、好友、商店和专业的训练模式。它是<b>免费</b>的，我们出于对这款游戏的热爱而制作。</p>
   <div class="tags">
@@ -276,10 +282,19 @@
   </div>
 
   <div class="shots">
-    <figure><img src="../img/menu.png" alt="全新主菜单" loading="lazy"><figcaption>全新主菜单</figcaption></figure>
-    <figure><img src="../img/pelea.png" alt="精简的对战 HUD" loading="lazy"><figcaption>精简的对战 HUD</figcaption></figure>
+    <figure><img src="../img/09bp/terry.gif" alt="KOF 2003 的特瑞" loading="lazy"><figcaption>KOF 2003 的特瑞</figcaption></figure>
+    <figure><img src="../img/09bp/billy.gif" alt="KOF 2003 的比利" loading="lazy"><figcaption>KOF 2003 的比利</figcaption></figure>
+    <figure><img src="../img/09bp/athena.gif" alt="KOF XI 的雅典娜" loading="lazy"><figcaption>KOF XI 的雅典娜</figcaption></figure>
+    <figure><img src="../img/09bp/nameless.gif" alt="NAMELESS" loading="lazy"><figcaption>NAMELESS</figcaption></figure>
+  </div>
+  <div class="shots s3">
+    <figure><img src="../img/09bp/menu.png" alt="全新主菜单" loading="lazy"><figcaption>全新主菜单</figcaption></figure>
+    <figure><img src="../img/09bp/plus_pelea.png" alt="PLUS 模式：每次命中积攒一条气槽" loading="lazy"><figcaption>PLUS 模式：每次命中积攒一条气槽</figcaption></figure>
     <figure><img src="../img/entrenamiento.png" alt="COIN 2 训练菜单" loading="lazy"><figcaption>COIN 2 训练菜单</figcaption></figure>
-    <figure><img src="../img/personalizacion.png" alt="HIT 和 MAX 自定义" loading="lazy"><figcaption>HIT 和 MAX 自定义</figcaption></figure>
+  </div>
+  <div class="shots s2">
+    <figure><img class="ancha" src="../img/09bp/android.png" alt="Android 版可用摇杆或十字键" loading="lazy"><figcaption>Android 版可用摇杆或十字键</figcaption></figure>
+    <figure><img class="ancha" src="../img/09bp/android_controles.png" alt="按自己的习惯摆放按键" loading="lazy"><figcaption>按自己的习惯摆放按键</figcaption></figure>
   </div>
 </div></section>
 
@@ -288,14 +303,18 @@
   <div class="kicker">Multiplayer</div>
   <h2><span class="acc">在线</span>对战</h2>
   <p class="lead">MULTIPLAYER 菜单的灵感来自现代射击游戏：旋转的地球、你的玩家卡、在线好友和最近的对局，全部在游戏内绘制。</p>
-  <div class="shots" style="margin-bottom:28px;grid-template-columns:repeat(3,1fr)">
-    <figure><img src="../img/multiplayer.png" alt="MULTIPLAYER 面板：你的资料和匹配" loading="lazy"><figcaption>MULTIPLAYER 面板：你的资料和匹配</figcaption></figure>
-    <figure><img src="../img/ranked.png" alt="RANKED 子菜单" loading="lazy"><figcaption>RANKED 子菜单</figcaption></figure>
-    <figure><img src="../img/partida_rapida.png" alt="快速对战：选择 FT2 到 FT4" loading="lazy"><figcaption>快速对战：选择 FT2 到 FT4</figcaption></figure>
-    <figure><img src="../img/perfil.png" alt="查看资料：你的段位、等级和胜场" loading="lazy"><figcaption>查看资料：你的段位、等级和胜场</figcaption></figure>
-    <figure><img src="../img/score.png" alt="SCORE：你的对战记录" loading="lazy"><figcaption>SCORE：你的对战记录</figcaption></figure>
+  <div class="shots s3" style="margin-bottom:10px">
+    <figure><img src="../img/09bp/plus_elige.png" alt="选择 NORMAL 或 PLUS" loading="lazy"><figcaption>选择 NORMAL 或 PLUS</figcaption></figure>
+    <figure><img src="../img/09bp/plus_menu.png" alt="MULTIPLAYER PLUS：个人资料与匹配" loading="lazy"><figcaption>MULTIPLAYER PLUS：个人资料与匹配</figcaption></figure>
+    <figure><img src="../img/09bp/partida_rapida.png" alt="快速对战：选择 FT2 到 FT4" loading="lazy"><figcaption>快速对战：选择 FT2 到 FT4</figcaption></figure>
+    <figure><img src="../img/09bp/sala.png" alt="房间：邀请两位好友" loading="lazy"><figcaption>房间：邀请两位好友</figcaption></figure>
+    <figure><img src="../img/09bp/torneo.png" alt="最多 24 人的锦标赛" loading="lazy"><figcaption>最多 24 人的锦标赛</figcaption></figure>
+    <figure><img src="../img/09bp/clanes.png" alt="战队排行榜" loading="lazy"><figcaption>战队排行榜</figcaption></figure>
+    <figure><img src="../img/09bp/live.png" alt="LIVE：实时观看对战" loading="lazy"><figcaption>LIVE：实时观看对战</figcaption></figure>
+    <figure><img src="../img/09bp/grupo.png" alt="与好友一起玩的小组" loading="lazy"><figcaption>与好友一起玩的小组</figcaption></figure>
     <figure><img src="../img/seleccion.png" alt="在线选人：双方玩家的卡片" loading="lazy"><figcaption>在线选人：双方玩家的卡片</figcaption></figure>
   </div>
+  <p style="margin:0 0 28px;font-size:13px;color:var(--mut)">图片中的名字和战队均为示例。</p>
   <div class="grid">
     <div class="card"><span class="em">⚡</span><h3>快速对战</h3><p>FT2 到 FT4 的休闲对局。只会和选择相同赛制的人匹配，结束后可以申请再战。</p></div>
     <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>先赢 5 局。赢一场约 +25 分，输一场约 −20 分，会根据对手段位调整，3-0 获胜额外 +5。中途退出算输；升段后有几场保护局，不会马上掉段。</p></div>
@@ -380,9 +399,10 @@
     </div>
   </div>
   <div class="note">在线对战时，每位玩家看到的是自己的打击和 MAX 风格：你解锁的东西就是你的展示。一切（金币、购买和保存的录像）都由服务器决定，没人能在自己电脑上作弊。</div>
-  <div class="shots" style="margin-top:28px;grid-template-columns:repeat(2,1fr)">
-    <figure><img src="../img/custom_marco.png" alt="CUSTOM › 边框：选择你的卡片边框" loading="lazy"><figcaption>CUSTOM › 边框：选择你的卡片边框</figcaption></figure>
-    <figure><img src="../img/custom_emblema.png" alt="CUSTOM › 徽章：选择你的徽章" loading="lazy"><figcaption>CUSTOM › 徽章：选择你的徽章</figcaption></figure>
+  <div class="shots s3" style="margin-top:28px">
+    <figure><img src="../img/09bp/custom_max.png" alt="CUSTOM › MAX：选择你的动画" loading="lazy"><figcaption>CUSTOM › MAX：选择你的动画</figcaption></figure>
+    <figure><img class="corta" src="../img/09bp/custom_marco.png" alt="CUSTOM › 边框：选择你的卡片边框" loading="lazy"><figcaption>CUSTOM › 边框：选择你的卡片边框</figcaption></figure>
+    <figure><img class="corta" src="../img/09bp/custom_emblema.png" alt="CUSTOM › 徽章：选择你的徽章" loading="lazy"><figcaption>CUSTOM › 徽章：选择你的徽章</figcaption></figure>
   </div>
 
   <h3 style="margin-top:50px;font-size:22px">即将上架</h3>

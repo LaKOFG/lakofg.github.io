@@ -160,6 +160,12 @@
   .shots figure:hover{border-color:rgba(242,193,78,.5);transform:translateY(-2px)}
   .shots img{display:block;width:100%;aspect-ratio:320/224;image-rendering:pixelated}
   .shots figcaption{padding:8px 12px;font-size:13px;color:var(--mut)}
+  .shots.s3{grid-template-columns:repeat(3,1fr)}
+  .shots.s2{grid-template-columns:repeat(2,1fr)}
+  .shots .ancha{aspect-ratio:1200/554;image-rendering:auto}
+  .shots .corta{object-fit:cover;object-position:top}
+  @media(max-width:900px){.shots.s3{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.shots.s2{grid-template-columns:1fr}}
 
   /* LEGAL */
   .legal{background:var(--bg2)}
@@ -220,7 +226,7 @@
 
 <!-- HERO -->
 <header class="hero"><div class="wrap">
-  <div class="kicker">ファンプロジェクト · バージョン 0.09B</div>
+  <div class="kicker">ファンプロジェクト · バージョン 0.09BP</div>
   <h1>La<span class="r">KOF</span>G<span class="g">La KOF Global</span></h1>
   <p>競技向けに磨き上げた、オンライン対応の<b>ザ・キング・オブ・ファイターズ2002</b>。本物の60fpsで動き、新しいメニュー、ランクマッチ、フレンド、ショップ、本格的なトレーニングモードを搭載。<b>無料</b>です。このゲームへの愛だけで作りました。</p>
   <div class="tags">
@@ -276,10 +282,19 @@
   </div>
 
   <div class="shots">
-    <figure><img src="../img/menu.png" alt="新しいメインメニュー" loading="lazy"><figcaption>新しいメインメニュー</figcaption></figure>
-    <figure><img src="../img/pelea.png" alt="対戦中のコンパクトなHUD" loading="lazy"><figcaption>対戦中のコンパクトなHUD</figcaption></figure>
+    <figure><img src="../img/09bp/terry.gif" alt="KOF 2003 のテリー" loading="lazy"><figcaption>KOF 2003 のテリー</figcaption></figure>
+    <figure><img src="../img/09bp/billy.gif" alt="KOF 2003 のビリー" loading="lazy"><figcaption>KOF 2003 のビリー</figcaption></figure>
+    <figure><img src="../img/09bp/athena.gif" alt="KOF XI のアテナ" loading="lazy"><figcaption>KOF XI のアテナ</figcaption></figure>
+    <figure><img src="../img/09bp/nameless.gif" alt="NAMELESS" loading="lazy"><figcaption>NAMELESS</figcaption></figure>
+  </div>
+  <div class="shots s3">
+    <figure><img src="../img/09bp/menu.png" alt="新しいメインメニュー" loading="lazy"><figcaption>新しいメインメニュー</figcaption></figure>
+    <figure><img src="../img/09bp/plus_pelea.png" alt="PLUSモード：攻撃が当たるたびにゲージが1本たまる" loading="lazy"><figcaption>PLUSモード：攻撃が当たるたびにゲージが1本たまる</figcaption></figure>
     <figure><img src="../img/entrenamiento.png" alt="トレーニングのCOIN 2メニュー" loading="lazy"><figcaption>トレーニングのCOIN 2メニュー</figcaption></figure>
-    <figure><img src="../img/personalizacion.png" alt="HITとMAXのカスタマイズ" loading="lazy"><figcaption>HITとMAXのカスタマイズ</figcaption></figure>
+  </div>
+  <div class="shots s2">
+    <figure><img class="ancha" src="../img/09bp/android.png" alt="Android ではスティックか十字キーを選べる" loading="lazy"><figcaption>Android ではスティックか十字キーを選べる</figcaption></figure>
+    <figure><img class="ancha" src="../img/09bp/android_controles.png" alt="ボタンは自由に配置できる" loading="lazy"><figcaption>ボタンは自由に配置できる</figcaption></figure>
   </div>
 </div></section>
 
@@ -288,14 +303,18 @@
   <div class="kicker">Multiplayer</div>
   <h2><span class="acc">オンライン</span>対戦</h2>
   <p class="lead">MULTIPLAYERメニューは最近のシューティングゲームを参考にしています。回る惑星、プレイヤーカード、オンラインのフレンド、最近の試合。すべてゲームの中に描かれています。</p>
-  <div class="shots" style="margin-bottom:28px;grid-template-columns:repeat(3,1fr)">
-    <figure><img src="../img/multiplayer.png" alt="MULTIPLAYER パネル：プロフィールと対戦相手検索" loading="lazy"><figcaption>MULTIPLAYER パネル：プロフィールと対戦相手検索</figcaption></figure>
-    <figure><img src="../img/ranked.png" alt="RANKED サブメニュー" loading="lazy"><figcaption>RANKED サブメニュー</figcaption></figure>
-    <figure><img src="../img/partida_rapida.png" alt="クイックマッチ：FT2〜FT4 を選択" loading="lazy"><figcaption>クイックマッチ：FT2〜FT4 を選択</figcaption></figure>
-    <figure><img src="../img/perfil.png" alt="プロフィール表示：ランク、レベル、勝利数" loading="lazy"><figcaption>プロフィール表示：ランク、レベル、勝利数</figcaption></figure>
-    <figure><img src="../img/score.png" alt="SCORE：対戦履歴" loading="lazy"><figcaption>SCORE：対戦履歴</figcaption></figure>
+  <div class="shots s3" style="margin-bottom:10px">
+    <figure><img src="../img/09bp/plus_elige.png" alt="NORMAL か PLUS を選択" loading="lazy"><figcaption>NORMAL か PLUS を選択</figcaption></figure>
+    <figure><img src="../img/09bp/plus_menu.png" alt="MULTIPLAYER PLUS：プロフィールと対戦相手検索" loading="lazy"><figcaption>MULTIPLAYER PLUS：プロフィールと対戦相手検索</figcaption></figure>
+    <figure><img src="../img/09bp/partida_rapida.png" alt="クイックマッチ：FT2〜FT4 を選択" loading="lazy"><figcaption>クイックマッチ：FT2〜FT4 を選択</figcaption></figure>
+    <figure><img src="../img/09bp/sala.png" alt="ルーム：友だちを2人招待" loading="lazy"><figcaption>ルーム：友だちを2人招待</figcaption></figure>
+    <figure><img src="../img/09bp/torneo.png" alt="最大24人の大会" loading="lazy"><figcaption>最大24人の大会</figcaption></figure>
+    <figure><img src="../img/09bp/clanes.png" alt="クランのランキング" loading="lazy"><figcaption>クランのランキング</figcaption></figure>
+    <figure><img src="../img/09bp/live.png" alt="LIVE：対戦をライブ観戦" loading="lazy"><figcaption>LIVE：対戦をライブ観戦</figcaption></figure>
+    <figure><img src="../img/09bp/grupo.png" alt="友だちと遊ぶグループ" loading="lazy"><figcaption>友だちと遊ぶグループ</figcaption></figure>
     <figure><img src="../img/seleccion.png" alt="オンラインのキャラ選択：両プレイヤーのカード" loading="lazy"><figcaption>オンラインのキャラ選択：両プレイヤーのカード</figcaption></figure>
   </div>
+  <p style="margin:0 0 28px;font-size:13px;color:var(--mut)">画像内の名前とクランは見本です。</p>
   <div class="grid">
     <div class="card"><span class="em">⚡</span><h3>クイックマッチ</h3><p>FT2〜FT4のカジュアル対戦。同じ形式を選んだ人とだけマッチングし、終わったら再戦を申し込めます。</p></div>
     <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>5本先取。相手のランクに応じて勝てば約+25ポイント、負ければ約−20ポイント、3-0なら+5のボーナス。途中で抜けると負け扱いです。ランクが上がった直後は、数試合のあいだ降格しません。</p></div>
@@ -380,9 +399,10 @@
     </div>
   </div>
   <div class="note">オンラインでは、各プレイヤーに自分の打撃・MAXスタイルが表示されます。手に入れたものを見せられるのはあなた自身です。コイン、購入、保存したリプレイはすべてサーバーが管理するので、PCからの不正はできません。</div>
-  <div class="shots" style="margin-top:28px;grid-template-columns:repeat(2,1fr)">
-    <figure><img src="../img/custom_marco.png" alt="CUSTOM › フレーム：カードのフレームを選ぶ" loading="lazy"><figcaption>CUSTOM › フレーム：カードのフレームを選ぶ</figcaption></figure>
-    <figure><img src="../img/custom_emblema.png" alt="CUSTOM › エンブレム：エンブレムを選ぶ" loading="lazy"><figcaption>CUSTOM › エンブレム：エンブレムを選ぶ</figcaption></figure>
+  <div class="shots s3" style="margin-top:28px">
+    <figure><img src="../img/09bp/custom_max.png" alt="CUSTOM › MAX：アニメーションを選ぶ" loading="lazy"><figcaption>CUSTOM › MAX：アニメーションを選ぶ</figcaption></figure>
+    <figure><img class="corta" src="../img/09bp/custom_marco.png" alt="CUSTOM › フレーム：カードのフレームを選ぶ" loading="lazy"><figcaption>CUSTOM › フレーム：カードのフレームを選ぶ</figcaption></figure>
+    <figure><img class="corta" src="../img/09bp/custom_emblema.png" alt="CUSTOM › エンブレム：エンブレムを選ぶ" loading="lazy"><figcaption>CUSTOM › エンブレム：エンブレムを選ぶ</figcaption></figure>
   </div>
 
   <h3 style="margin-top:50px;font-size:22px">ショップに追加予定</h3>

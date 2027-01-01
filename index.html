@@ -160,6 +160,12 @@
   .shots figure:hover{border-color:rgba(242,193,78,.5);transform:translateY(-2px)}
   .shots img{display:block;width:100%;aspect-ratio:320/224;image-rendering:pixelated}
   .shots figcaption{padding:8px 12px;font-size:13px;color:var(--mut)}
+  .shots.s3{grid-template-columns:repeat(3,1fr)}
+  .shots.s2{grid-template-columns:repeat(2,1fr)}
+  .shots .ancha{aspect-ratio:1200/554;image-rendering:auto}
+  .shots .corta{object-fit:cover;object-position:top}
+  @media(max-width:900px){.shots.s3{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.shots.s2{grid-template-columns:1fr}}
 
   /* LEGAL */
   .legal{background:var(--bg2)}
@@ -220,7 +226,7 @@
 
 <!-- HERO -->
 <header class="hero"><div class="wrap">
-  <div class="kicker">Proyecto de fans · Versión 0.09B</div>
+  <div class="kicker">Proyecto de fans · Versión 0.09BP</div>
   <h1>La<span class="r">KOF</span>G<span class="g">La KOF Global</span></h1>
   <p>Un <b>The King of Fighters 2002</b> competitivo, pulido y en línea. Se juega a 60 fps de verdad, trae menús nuevos, ranked, amigos, tienda y un modo entrenamiento serio. Es <b>gratis</b> y lo hicimos por amor al juego.</p>
   <div class="tags">
@@ -276,10 +282,19 @@
   </div>
 
   <div class="shots">
-    <figure><img src="./img/menu.png" alt="Menú principal nuevo" loading="lazy"><figcaption>Menú principal nuevo</figcaption></figure>
-    <figure><img src="./img/pelea.png" alt="HUD compacto en pelea" loading="lazy"><figcaption>HUD compacto en pelea</figcaption></figure>
+    <figure><img src="./img/09bp/terry.gif" alt="Terry de KOF 2003" loading="lazy"><figcaption>Terry de KOF 2003</figcaption></figure>
+    <figure><img src="./img/09bp/billy.gif" alt="Billy de KOF 2003" loading="lazy"><figcaption>Billy de KOF 2003</figcaption></figure>
+    <figure><img src="./img/09bp/athena.gif" alt="Athena de KOF XI" loading="lazy"><figcaption>Athena de KOF XI</figcaption></figure>
+    <figure><img src="./img/09bp/nameless.gif" alt="NAMELESS" loading="lazy"><figcaption>NAMELESS</figcaption></figure>
+  </div>
+  <div class="shots s3">
+    <figure><img src="./img/09bp/menu.png" alt="Menú principal nuevo" loading="lazy"><figcaption>Menú principal nuevo</figcaption></figure>
+    <figure><img src="./img/09bp/plus_pelea.png" alt="MODO PLUS: cada golpe llena una barra" loading="lazy"><figcaption>MODO PLUS: cada golpe llena una barra</figcaption></figure>
     <figure><img src="./img/entrenamiento.png" alt="Menú COIN 2 de entrenamiento" loading="lazy"><figcaption>Menú COIN 2 de entrenamiento</figcaption></figure>
-    <figure><img src="./img/personalizacion.png" alt="Personalización de HIT y MAX" loading="lazy"><figcaption>Personalización de HIT y MAX</figcaption></figure>
+  </div>
+  <div class="shots s2">
+    <figure><img class="ancha" src="./img/09bp/android.png" alt="En Android, con palanca o cruceta" loading="lazy"><figcaption>En Android, con palanca o cruceta</figcaption></figure>
+    <figure><img class="ancha" src="./img/09bp/android_controles.png" alt="Acomoda los botones a tu gusto" loading="lazy"><figcaption>Acomoda los botones a tu gusto</figcaption></figure>
   </div>
 </div></section>
 
@@ -288,14 +303,18 @@
   <div class="kicker">Multiplayer</div>
   <h2>Juego <span class="acc">en línea</span></h2>
   <p class="lead">El menú MULTIPLAYER se inspira en los shooters modernos: un planeta que gira, tu tarjeta de jugador, amigos conectados y partidas recientes, todo dibujado dentro del juego.</p>
-  <div class="shots" style="margin-bottom:28px;grid-template-columns:repeat(3,1fr)">
-    <figure><img src="./img/multiplayer.png" alt="Panel de MULTIPLAYER: tu perfil y la búsqueda" loading="lazy"><figcaption>Panel de MULTIPLAYER: tu perfil y la búsqueda</figcaption></figure>
-    <figure><img src="./img/ranked.png" alt="Submenú RANKED" loading="lazy"><figcaption>Submenú RANKED</figcaption></figure>
-    <figure><img src="./img/partida_rapida.png" alt="PARTIDA RÁPIDA: elige FT2 a FT4" loading="lazy"><figcaption>PARTIDA RÁPIDA: elige FT2 a FT4</figcaption></figure>
-    <figure><img src="./img/perfil.png" alt="VER PERFIL: tu rango, nivel y victorias" loading="lazy"><figcaption>VER PERFIL: tu rango, nivel y victorias</figcaption></figure>
-    <figure><img src="./img/score.png" alt="SCORE: tu historial de partidas" loading="lazy"><figcaption>SCORE: tu historial de partidas</figcaption></figure>
+  <div class="shots s3" style="margin-bottom:10px">
+    <figure><img src="./img/09bp/plus_elige.png" alt="Elige NORMAL o PLUS" loading="lazy"><figcaption>Elige NORMAL o PLUS</figcaption></figure>
+    <figure><img src="./img/09bp/plus_menu.png" alt="MULTIPLAYER PLUS: tu perfil y la búsqueda" loading="lazy"><figcaption>MULTIPLAYER PLUS: tu perfil y la búsqueda</figcaption></figure>
+    <figure><img src="./img/09bp/partida_rapida.png" alt="PARTIDA RÁPIDA: elige FT2 a FT4" loading="lazy"><figcaption>PARTIDA RÁPIDA: elige FT2 a FT4</figcaption></figure>
+    <figure><img src="./img/09bp/sala.png" alt="SALA: invita a dos amigos" loading="lazy"><figcaption>SALA: invita a dos amigos</figcaption></figure>
+    <figure><img src="./img/09bp/torneo.png" alt="Torneos de hasta 24 jugadores" loading="lazy"><figcaption>Torneos de hasta 24 jugadores</figcaption></figure>
+    <figure><img src="./img/09bp/clanes.png" alt="Tabla de clanes" loading="lazy"><figcaption>Tabla de clanes</figcaption></figure>
+    <figure><img src="./img/09bp/live.png" alt="LIVE: mira peleas en vivo" loading="lazy"><figcaption>LIVE: mira peleas en vivo</figcaption></figure>
+    <figure><img src="./img/09bp/grupo.png" alt="Grupos para jugar entre amigos" loading="lazy"><figcaption>Grupos para jugar entre amigos</figcaption></figure>
     <figure><img src="./img/seleccion.png" alt="Selección en línea: las tarjetas de los dos jugadores" loading="lazy"><figcaption>Selección en línea: las tarjetas de los dos jugadores</figcaption></figure>
   </div>
+  <p style="margin:0 0 28px;font-size:13px;color:var(--mut)">Los nombres y clanes de las imágenes son de ejemplo.</p>
   <div class="grid">
     <div class="card"><span class="em">⚡</span><h3>Partida rápida</h3><p>Partidas casuales de FT2 a FT4. Solo te junta con alguien que eligió el mismo formato y al final se puede pedir revancha.</p></div>
     <div class="card"><span class="em">🏆</span><h3>Ranked</h3><p>Al mejor de 5. Ganas unos +25 puntos y pierdes unos −20, ajustados según el rango del rival, con +5 si ganas 3-0. Salirse a la mitad cuenta como derrota y, cuando subes de rango, tienes unas partidas de protección antes de poder bajar.</p></div>
@@ -380,9 +399,10 @@
     </div>
   </div>
   <div class="note">En línea, cada jugador ve su propio estilo de golpes y de MAX: lo que desbloqueas lo luces tú. Todo lo decide el servidor (monedas, compras y repeticiones guardadas), así que no se puede hacer trampa desde la PC.</div>
-  <div class="shots" style="margin-top:28px;grid-template-columns:repeat(2,1fr)">
-    <figure><img src="./img/custom_marco.png" alt="CUSTOM › MARCO: elige el marco de tu tarjeta" loading="lazy"><figcaption>CUSTOM › MARCO: elige el marco de tu tarjeta</figcaption></figure>
-    <figure><img src="./img/custom_emblema.png" alt="CUSTOM › EMBLEMA: elige tu emblema" loading="lazy"><figcaption>CUSTOM › EMBLEMA: elige tu emblema</figcaption></figure>
+  <div class="shots s3" style="margin-top:28px">
+    <figure><img src="./img/09bp/custom_max.png" alt="CUSTOM › MAX: elige tu animación" loading="lazy"><figcaption>CUSTOM › MAX: elige tu animación</figcaption></figure>
+    <figure><img class="corta" src="./img/09bp/custom_marco.png" alt="CUSTOM › MARCO: elige el marco de tu tarjeta" loading="lazy"><figcaption>CUSTOM › MARCO: elige el marco de tu tarjeta</figcaption></figure>
+    <figure><img class="corta" src="./img/09bp/custom_emblema.png" alt="CUSTOM › EMBLEMA: elige tu emblema" loading="lazy"><figcaption>CUSTOM › EMBLEMA: elige tu emblema</figcaption></figure>
   </div>
 
   <h3 style="margin-top:50px;font-size:22px">Lo que viene a la tienda</h3>
