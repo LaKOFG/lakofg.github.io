@@ -49,12 +49,14 @@ Esto apenas empieza: cada semana salen cosas nuevas y vienen muchas más.
 - 🖼️ Más marcos y emblemas en la tienda.
 - 🏟️ Más escenarios animados a 60 fps y escenarios únicos para LaKOFG.
 
-## 🆕 Novedades de la 0.09BP (202612311642)
+## 🆕 Novedades de la 0.09BP (202612311754)
 
+- 🎨 **CUSTOM por separado**: lo que compras en NORMAL se queda en NORMAL y lo de PLUS en PLUS. Tus monedas son las mismas en los dos lados.
+- 👕 **TERRY 2003, BILLY 2003 y ATHENA XI** ya salen en CUSTOM > SKINS, gratis por ahora.
 - 💻 **También en PC**: a partir de esta versión, cuando cambien los dibujos o los personajes se baja solo lo que cambió, en Windows y en Linux.
 - 🌌 **Dos universos, NORMAL y PLUS**: cada lado tiene su gente en línea, sus salas y su LIVE. El juego te dice en qué lado están tus amigos.
 - 🏅 **RANKED PLUS aparte**: en PLUS todos empiezan de cero, con su propio rango y su propia tabla. Lo que tienes en NORMAL no cambia.
-- ⬇️ Si ya tenías la 0.09BP, esta actualización pesa menos de 1 MB.
+- ⬇️ Si ya tenías la 0.09BP, esta actualización pesa menos de 2 MB.
 - ➕ **MODO PLUS**: MULTIPLAYER pregunta NORMAL o PLUS. En PLUS cada golpe llena una barra y hay una barra extra para el counter y para pasarse rodando. Tiene su PARTIDA RÁPIDA, RANKED, SALA y LIVE.
 - 🔁 **Sala por turnos sin salir del juego**: el que gana se queda con su equipo y el siguiente entra directo a elegir. Siempre a 1.
 - 🔎 **Una sola fila de FT2 a FT4**: si no hay nadie con tu mismo FT, te junta con quien busque otro y se juega el más corto.
@@ -152,9 +154,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  96c504a881dc4b26e70d6465ac761b98ba4817facb8e907af8a2d69b20a96a1e
-Linux    b6c19f042f7ac501619f98386cc69e9e178856b5e8b1c7c62ac4b56bb82aa7d2
-Android  8b62ca7a1165da706e1b7e5b5227b93f9dcc830974106a7e22b7495a53c1e74b
+Windows  f27fac4835bd973a5b8aac2f3a00858813ecbda7e5b1d4f04e20b49cce60888e
+Linux    f984e7d6aae196d32f17b88f9d38157b36e62843a9b8ee7e8be38ebf80b26fe3
+Android  ab4ab4b5543b2a157255db5175eae8914721ccbd13016cedfa27e759131d6207
 ```
 </details>
 
