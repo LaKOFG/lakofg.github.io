@@ -35,9 +35,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  08c6eda6d944898d8fdab914a373dee87c33d8960e36ef7341f5873ccb329dff
-Linux    c09923fba03532c56d7df37dc22f2b125f6db5f1b023c62a63b8cdfedf8155f2
-Android  6c10be040f6d5121c9880deb84773c3cb287cfb1c66b58b11336a5199b65030c
+Windows  c0e5ee946678dd039e21a15c71b801ecff28c4486a5b6f6c0e155a206828c398
+Linux    8126c2691d43b7bdcadb704fcf3854707a82dc9115983dcdbe7e98db7b3cf975
+Android  f5f52a575348859bfce58449b079ffd3a640687bc3d3e43047ebe1408280c7d2
 ```
 </details>
 
@@ -100,8 +100,9 @@ El celular pelea en línea contra la PC. Juega con **palanca o cruceta**, acomod
 | 🔒 **Online limpio** | Sin trucos, estados guardados ni pausas en las partidas en línea. |
 | 🌎 **6 idiomas** | Español, inglés, portugués, francés, italiano y alemán. Todos buscan rival juntos. |
 
-## 🆕 Novedades de la 0.09BP (202701012126)
+## 🆕 Novedades de la 0.09BP (202701012326)
 
+- 🛣️ **Camino doble**: en las peleas con conexión lenta o a saltos, cada botón viaja por dos caminos y vale el que llegue primero. Menos tirones. Quien mira LIVE en PC también puede ayudar a otras peleas.
 - 📶 **Mejor conexión**: si una pelea va lenta, el juego busca solo un camino mejor, por el servidor o por otro jugador conectado, y se cambia sin cortar la pelea.
 - 🤝 **Ayudar a otros**: mientras no peleas en línea, tu PC puede pasar los botones de otra pelea con mala conexión. Usa un poco de tu internet. Se apaga en MULTIPLAYER > D (FILTRO) > AYUDAR A OTROS. Los celulares reciben ayuda, pero no la dan.
 **Lo último**
