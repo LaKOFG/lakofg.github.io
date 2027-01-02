@@ -35,9 +35,9 @@ Las descargas salen del servidor oficial del proyecto, el mismo que hace funcion
 <summary>Huellas SHA-256 para comprobar la descarga</summary>
 
 ```
-Windows  24311396ad00cfd074aebde205915408f2cc0c57a678b35271271a398415ae36
-Linux    d6a1d17078a31f06d5477fd7609b446af7be1b5f06e9178c99181cf23179af9c
-Android  13a91de6a5f6af9ac342de59f4aaf39c8337512e4600aec49e71ab9578f4d4f2
+Windows  08c6eda6d944898d8fdab914a373dee87c33d8960e36ef7341f5873ccb329dff
+Linux    c09923fba03532c56d7df37dc22f2b125f6db5f1b023c62a63b8cdfedf8155f2
+Android  6c10be040f6d5121c9880deb84773c3cb287cfb1c66b58b11336a5199b65030c
 ```
 </details>
 
@@ -100,8 +100,10 @@ El celular pelea en línea contra la PC. Juega con **palanca o cruceta**, acomod
 | 🔒 **Online limpio** | Sin trucos, estados guardados ni pausas en las partidas en línea. |
 | 🌎 **6 idiomas** | Español, inglés, portugués, francés, italiano y alemán. Todos buscan rival juntos. |
 
-## 🆕 Novedades de la 0.09BP (202701010319)
+## 🆕 Novedades de la 0.09BP (202701012126)
 
+- 📶 **Mejor conexión**: si una pelea va lenta, el juego busca solo un camino mejor, por el servidor o por otro jugador conectado, y se cambia sin cortar la pelea.
+- 🤝 **Ayudar a otros**: mientras no peleas en línea, tu PC puede pasar los botones de otra pelea con mala conexión. Usa un poco de tu internet. Se apaga en MULTIPLAYER > D (FILTRO) > AYUDAR A OTROS. Los celulares reciben ayuda, pero no la dan.
 **Lo último**
 
 - 🏟 Los escenarios de KOF XI ya se mueven como deben, e Italia tiene día, tarde y noche.
